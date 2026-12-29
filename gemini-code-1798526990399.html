@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>पाणिनीयसमासविधाने विशेषणविशेष्यभावः तत्क्रमव्यतिक्रमश्च — शास्त्रीय स्वाध्याय-नोट्स</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f7f4ee;
+      --bg-paper: #ffffff;
+      --bg-sidebar: #fcfaf5;
+      --bg-card: #fbf9f4;
+      --bg-sutra: #fff8eb;
+      --bg-alert: #fef2f2;
+      --bg-info: #eff6ff;
+      --bg-success: #ecfdf5;
+      --text-main: #1f2428;
+      --text-muted: #555e67;
+      --accent-primary: #7c2d12;     /* शास्त्रीय गेरुआ-कत्थई */
+      --accent-secondary: #1e40af;   /* गहन नील */
+      --accent-gold: #b45309;        /* स्वर्णिम-काषाय */
+      --accent-teal: #0f766e;
+      --border-soft: #e5dfd3;
+      --border-strong: #cfc6b4;
+      --shadow-sm: 0 2px 8px rgba(45, 30, 15, 0.06);
+      --radius: 10px;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #121417;
+      --bg-paper: #1a1d22;
+      --bg-sidebar: #16191d;
+      --bg-card: #21252c;
+      --bg-sutra: #2b2418;
+      --bg-alert: #2d1c1e;
+      --bg-info: #192436;
+      --bg-success: #162923;
+      --text-main: #eaecef;
+      --text-muted: #a6b0ba;
+      --accent-primary: #f59e0b;
+      --accent-secondary: #93c5fd;
+      --accent-gold: #fbbf24;
+      --accent-teal: #5eead4;
+      --border-soft: #2e343d;
+      --border-strong: #414956;
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.75;
+      font-size: 15.5px;
+    }
+
+    /* Layout */
+    .layout {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      max-width: 1260px;
+      margin: 0 auto;
+      min-height: 100vh;
+    }
+
+    /* Sidebar Navigation */
+    .sidebar {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border-soft);
+      padding: 22px 18px;
+    }
+
+    .brand-box {
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 2px solid var(--accent-primary);
+    }
+
+    .brand-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent-primary);
+      background: var(--bg-sutra);
+      border: 1px solid var(--border-strong);
+      padding: 2px 8px;
+      border-radius: 99px;
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      font-family: "Noto Serif Devanagari", serif;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--text-main);
+    }
+
+    .toolbar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      flex: 1;
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-paper);
+      color: var(--text-main);
+      padding: 7px 10px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent-primary);
+      background: var(--bg-sutra);
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: #ffffff;
+      border-color: var(--accent-primary);
+    }
+
+    [data-theme="dark"] .btn-primary {
+      color: #141414;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      background: var(--accent-primary);
+    }
+
+    .toc-heading {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      letter-spacing: 0.04em;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toc-list a {
+      display: block;
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 13.5px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border-left: 3px solid transparent;
+      line-height: 1.45;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      background: var(--bg-sutra);
+      border-left-color: var(--accent-primary);
+      color: var(--accent-primary);
+    }
+
+    .toc-sub {
+      padding-left: 20px !important;
+      font-size: 12.5px !important;
+      color: var(--text-muted) !important;
+    }
+
+    /* Main Paper */
+    .main-content {
+      padding: 28px 34px 60px;
+      min-width: 0;
+    }
+
+    .paper {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+      padding: 36px 40px;
+    }
+
+    /* Hero Header */
+    .hero {
+      border-bottom: 2px solid var(--border-soft);
+      padding-bottom: 22px;
+      margin-bottom: 28px;
+    }
+
+    .hero-kicker {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 6px;
+    }
+
+    .hero h1 {
+      font-family: "Noto Serif Devanagari", serif;
+      font-size: 27px;
+      line-height: 1.4;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 99px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+    }
+
+    .pill-accent {
+      background: var(--bg-sutra);
+      border-color: var(--accent-gold);
+      color: var(--accent-primary);
+    }
+
+    /* Headings */
+    section {
+      margin-bottom: 36px;
+      scroll-margin-top: 20px;
+    }
+
+    h2 {
+      font-family: "Noto Serif Devanagari", serif;
+      font-size: 21px;
+      color: var(--accent-primary);
+      border-bottom: 2px solid var(--border-soft);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 30px;
+      height: 30px;
+      padding: 0 8px;
+      border-radius: 7px;
+      background: var(--accent-primary);
+      color: #ffffff;
+      font-family: "Noto Sans Devanagari", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    [data-theme="dark"] .sec-num {
+      color: #141414;
+    }
+
+    h3 {
+      font-family: "Noto Serif Devanagari", serif;
+      font-size: 17.5px;
+      color: var(--accent-secondary);
+      margin: 20px 0 10px;
+    }
+
+    h4 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 12px 0 6px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    /* Lists */
+    ul.notes-list, ol.notes-list {
+      padding-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    ul.notes-list li, ol.notes-list li {
+      margin-bottom: 8px;
+    }
+
+    ul.notes-list ul {
+      margin-top: 6px;
+      padding-left: 20px;
+    }
+
+    /* Sanskrit Inline & Sutra Highlight */
+    .skt {
+      font-family: "Noto Serif Devanagari", serif;
+      font-weight: 600;
+      color: var(--accent-primary);
+      background: var(--bg-sutra);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .ref-num {
+      font-family: "Noto Sans Devanagari", sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-secondary);
+    }
+
+    /* Callout Boxes */
+    .callout {
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin: 16px 0;
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--accent-primary);
+      background: var(--bg-card);
+    }
+
+    .callout-sutra {
+      background: var(--bg-sutra);
+      border-left-color: var(--accent-gold);
+    }
+
+    .callout-info {
+      background: var(--bg-info);
+      border-left-color: var(--accent-secondary);
+    }
+
+    .callout-alert {
+      background: var(--bg-alert);
+      border-left-color: #b91c1c;
+    }
+
+    .callout-success {
+      background: var(--bg-success);
+      border-left-color: var(--accent-teal);
+    }
+
+    .callout-title {
+      font-weight: 700;
+      font-size: 14.5px;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    /* Grids & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 14px 0 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 14px 0 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+      break-inside: avoid;
+    }
+
+    .card-top-accent {
+      border-top: 3px solid var(--accent-primary);
+    }
+
+    .card-top-blue {
+      border-top: 3px solid var(--accent-secondary);
+    }
+
+    .card-top-teal {
+      border-top: 3px solid var(--accent-teal);
+    }
+
+    .card-badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: var(--bg-sutra);
+      color: var(--accent-primary);
+      margin-bottom: 6px;
+    }
+
+    .title-option {
+      font-family: "Noto Serif Devanagari", serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 4px 0 6px;
+      line-height: 1.5;
+    }
+
+    .card p:last-child, .card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.8px;
+      line-height: 1.6;
+    }
+
+    thead th {
+      background: var(--bg-sutra);
+      color: var(--accent-primary);
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 2px solid var(--border-strong);
+      vertical-align: top;
+    }
+
+    tbody td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:nth-child(even) {
+      background: var(--bg-card);
+    }
+
+    /* Chapter Cards */
+    .chapter-card {
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--accent-secondary);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      background: var(--bg-card);
+      break-inside: avoid;
+    }
+
+    .chapter-head {
+      font-family: "Noto Serif Devanagari", serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 6px;
+    }
+
+    /* Interactive Reading Checklist */
+    .checklist {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 15px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      cursor: pointer;
+    }
+
+    .checklist-item input[type="checkbox"] {
+      margin-top: 5px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent-teal);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .checklist-item.done {
+      background: var(--bg-success);
+      border-color: var(--accent-teal);
+    }
+
+    .checklist-item.done .check-title {
+      text-decoration: line-through;
+      opacity: 0.8;
+    }
+
+    .check-title {
+      font-weight: 700;
+      color: var(--accent-primary);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .progress-bar-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 8px;
+      background: var(--border-soft);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent-teal);
+      transition: width 0.25s ease;
+    }
+
+    /* Mobile Header */
+    .mobile-bar {
+      display: none;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--bg-paper);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 10px 14px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .footer-note {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-bar {
+        display: flex;
+      }
+
+      .sidebar {
+        display: none;
+        position: static;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--border-soft);
+      }
+
+      .sidebar.open {
+        display: block;
+      }
+
+      .main-content {
+        padding: 16px 12px 40px;
+      }
+
+      .paper {
+        padding: 20px 18px;
+      }
+
+      .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Print / PDF Styles */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #111111 !important;
+        font-size: 12pt;
+        line-height: 1.55;
+      }
+
+      .sidebar, .mobile-bar, .toolbar, .progress-bar-wrap {
+        display: none !important;
+      }
+
+      .layout {
+        display: block;
+        max-width: 100%;
+      }
+
+      .main-content {
+        padding: 0;
+      }
+
+      .paper {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      section {
+        margin-bottom: 22px;
+      }
+
+      .card, .callout, .chapter-card, tr {
+        break-inside: avoid;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mobile Top Bar -->
+  <div class="mobile-bar">
+    <strong style="font-size: 14px;">पाणिनीय समास स्वाध्याय-नोट्स</strong>
+    <div style="display:flex; gap:6px;">
+      <button type="button" class="btn" id="mobileTocBtn">विषय-सूची</button>
+      <button type="button" class="btn" onclick="toggleTheme()">थीम</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">PDF / प्रिन्ट</button>
+    </div>
+  </div>
+
+  <div class="layout">
+    <!-- Left Sidebar TOC -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-box">
+        <span class="brand-tag">शास्त्रीय लघु-शोध नोट्स</span>
+        <div class="brand-title">पाणिनीयसमासविधाने विशेषणविशेष्यभावः तत्क्रमव्यतिक्रमश्च</div>
+      </div>
+
+      <div class="toolbar">
+        <button type="button" class="btn" onclick="toggleTheme()">🌙 / ☀️ थीम</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ PDF / प्रिन्ट</button>
+      </div>
+
+      <div class="toc-heading">विषय-सूची (अनुक्रमणिका)</div>
+      <ul class="toc-list">
+        <li><a href="#sec-1">१. शीर्षक-समीक्षा एवं उन्नत विकल्प</a></li>
+        <li><a href="#sec-2">२. स्तर १ : विशेषण-विशेष्यभाव निर्धारण</a></li>
+        <li><a href="#sec-2-mbh" class="toc-sub">• महाभाष्य : कृष्णतिलाः बनाम तिलकृष्णाः</a></li>
+        <li><a href="#sec-2-kasika" class="toc-sub">• काशिका, न्यास व पदमञ्जरी विमर्श</a></li>
+        <li><a href="#sec-2-sk" class="toc-sub">• बालमनोरमा व तत्त्वबोधिनी विमर्श</a></li>
+        <li><a href="#sec-3">३. स्तर २ : पदक्रम-व्यतिक्रम एवं कारण</a></li>
+        <li><a href="#sec-3-kd" class="toc-sub">• कर्मधारय में व्यतिक्रम</a></li>
+        <li><a href="#sec-3-bv" class="toc-sub">• बहुव्रीहि में व्यतिक्रम</a></li>
+        <li><a href="#sec-3-reasons" class="toc-sub">• व्यतिक्रम के ६ संभावित कारण</a></li>
+        <li><a href="#sec-4">४. व्यापक परिप्रेक्ष्य व शाब्दबोध तुलना</a></li>
+        <li><a href="#sec-5">५. मूल आकर-ग्रन्थ एवं टीका-परम्परा</a></li>
+        <li><a href="#sec-6">६. आधुनिक प्रामाणिक पुस्तकें</a></li>
+        <li><a href="#sec-7">७. पूर्ववर्ती शोधप्रबन्ध व शोध-रिक्तता</a></li>
+        <li><a href="#sec-8">८. प्रमुख शोधपत्र एवं पत्रिका-आलेख</a></li>
+        <li><a href="#sec-9">९. अध्याय-योजना व स्वाध्याय-चेकलिस्ट</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Study Notes -->
+    <main class="main-content">
+      <article class="paper">
+
+        <!-- Hero -->
+        <header class="hero">
+          <div class="hero-kicker">लघु शोध प्रबन्ध — द्वि-स्तरीय शास्त्रीय स्वाध्याय एवं सन्दर्भ-नोट्स</div>
+          <h1>पाणिनीयसमासविधाने विशेषणविशेष्यभावः तत्क्रमव्यतिक्रमश्च</h1>
+          <p>
+            प्रमुख डिजिटल शोध-भण्डारों (शोधगंगा, राष्ट्रीय संस्कृत संस्थान/केन्द्रीय संस्कृत विश्वविद्यालय की ऑनलाइन शोध-सूचियों एवं प्राच्यविद्या-निर्देशिकाओं) के अनुशीलन से स्पष्ट है कि इस ठीक हूबहू शीर्षक से कोई स्वतन्त्र प्रकाशित पुस्तक या शोधप्रबन्ध उपलब्ध नहीं है। अतः आपका <strong>द्वि-स्तरीय दृष्टिकोण</strong>—प्रथम स्तर पर विशेषण-विशेष्यभाव का निर्धारण (महाभाष्य, न्यास–पदमञ्जरी तथा बालमनोरमा–तत्त्वबोधिनी के आलोक में) और द्वितीय स्तर पर कर्मधारय व बहुव्रीहि समासों में पदक्रम-व्यतिक्रम तथा उसके कारणों की मीमांसा—<strong>मौलिकता (Originality)</strong> एवं शास्त्रीय गम्भीरता की दृष्टि से अत्यन्त उत्कृष्ट है।
+          </p>
+          <div class="hero-meta">
+            <span class="pill pill-accent">स्तर १ : विशेषण-विशेष्यभाव निर्धारण</span>
+            <span class="pill pill-accent">स्तर २ : कर्मधारय व बहुव्रीहि में पदक्रम-व्यतिक्रम</span>
+            <span class="pill">महाभाष्य • न्यास • पदमञ्जरी • बालमनोरमा • तत्त्वबोधिनी</span>
+          </div>
+        </header>
+
+        <!-- SECTION 1 -->
+        <section id="sec-1">
+          <h2><span class="sec-num">१</span> प्रस्तावित शोध-शीर्षक की समीक्षा एवं उन्नत संस्कृत विकल्प</h2>
+
+          <div class="callout callout-info">
+            <div class="callout-title">वर्तमान प्रस्तावित शीर्षक :</div>
+            <p style="margin-bottom: 8px;"><span class="skt">“पाणिनीय समासविधाने विशेषण-विशेष्यभावस्य विश्लेषणात्मकम् अध्ययनम्”</span></p>
+            <ul class="notes-list" style="margin-bottom:0;">
+              <li><strong>समास-शैली का परिष्कार:</strong> <em>पाणिनीय समासविधाने</em> को पृथक् रखने की अपेक्षा <strong>पाणिनीयसमासविधाने</strong> (समस्तपद) लिखना अधिक शुद्ध पाणिनीय शैली है।</li>
+              <li><strong>द्वितीय स्तर (व्यतिक्रम) का स्पष्ट प्रतिबिम्ब:</strong> वर्तमान शीर्षक से आपके शोध का दूसरा विशिष्ट पक्ष—<strong>कर्मधारय व बहुव्रीहि में पदक्रम-व्यतिक्रम (पूर्वनिपात-परनिपात व्यभिचार)</strong>—स्पष्ट नहीं झलकता।</li>
+              <li><strong>शास्त्रीय शब्दावली:</strong> आङ्ग्ल <em>Analytical Study</em> के अनुवाद-रूप <em>विश्लेषणात्मकम् अध्ययनम्</em> की अपेक्षा <strong>समीक्षात्मकम् अध्ययनम्</strong>, <strong>शास्त्रीयम् अनुशीलनम्</strong> या <strong>विमर्शः</strong> अधिक प्रामाणिक माने जाते हैं।</li>
+            </ul>
+          </div>
+
+          <div class="grid-2">
+            <div class="card card-top-accent">
+              <span class="card-badge">विकल्प १ • सर्वश्रेष्ठ (दोनों स्तर स्पष्ट)</span>
+              <div class="title-option">पाणिनीयसमासविधाने विशेषणविशेष्यभावः तत्क्रमव्यतिक्रमश्च : एकं समीक्षात्मकम् अध्ययनम्</div>
+              <p>दोनों लक्ष्य—विशेषण-विशेष्यभाव का निर्धारण तथा पदक्रम का व्यतिक्रम—सन्तुलित व शुद्ध शास्त्रीय शैली में समाहित हैं।</p>
+            </div>
+
+            <div class="card card-top-blue">
+              <span class="card-badge">विकल्प २ • लघु शोध हेतु सर्वाधिक सुसीमित</span>
+              <div class="title-option">पाणिनीयसमासविधाने विशेषणविशेष्यभावः पूर्वनिपातव्यतिक्रमश्च (कर्मधारयबहुव्रीहिसमासयोः विशेषसन्दर्भे)</div>
+              <p>विषय-सीमा स्पष्ट होने से लघु शोध प्रबन्ध में उत्कृष्ट मूल्याङ्कन मिलता है; कर्मधारय व बहुव्रीहि सीधे निर्दिष्ट हैं।</p>
+            </div>
+
+            <div class="card card-top-teal">
+              <span class="card-badge">विकल्प ३ • पारम्परिक शास्त्र-शैली</span>
+              <div class="title-option">पाणिनीयसमासे विशेषणविशेष्यभावस्य निर्धारणं पदक्रमव्यतिक्रमश्च</div>
+              <p>संक्षिप्त रूप: <em>पाणिनीयसमासविधाने विशेषणविशेष्यभाव-व्यतिक्रमविमर्शः</em> — पारम्परिक संस्कृत विद्यापीठों की प्रौढ़ शैली के अनुकूल।</p>
+            </div>
+
+            <div class="card">
+              <span class="card-badge">विकल्प ४ • मूल शीर्षक के सर्वाधिक निकट</span>
+              <div class="title-option">पाणिनीयसमासविधाने विशेषणविशेष्यभावस्य स्वरूपं व्यतिक्रमश्च : एकं शास्त्रीयम् अनुशीलनम्</div>
+              <p>मूल भाव सुरक्षित रखते हुए इसमें <em>स्वरूपम्</em> (स्तर १) और <em>व्यतिक्रमः</em> (स्तर २) दोनों स्पष्ट कर दिए गए हैं।</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2">
+          <h2><span class="sec-num">२</span> प्रथम स्तर : विशेषण-विशेष्यभाव का निर्धारण (कौन शब्द विशेषण और कौन विशेष्य बनता है?)</h2>
+
+          <p>प्रथम स्तर का केन्द्रीय प्रश्न यह है कि दो समानाधिकरण पदों में से किस शब्द को <strong>विशेषण (भेदक/उपसर्जन)</strong> माना जाए और किसे <strong>विशेष्य (भेद्य/प्रधान)</strong>।</p>
+
+          <h3>२.१ अष्टाध्यायी में अपरिभाषित स्थिति एवं पतञ्जलि का द्रव्य-गुण सिद्धान्त</h3>
+          <ul class="notes-list">
+            <li>महर्षि पाणिनि ने अष्टाध्यायी में <em>समास</em> की भाँति <em>विशेषण</em> और <em>विशेष्य</em> की कोई औपचारिक परिभाषा नहीं दी है; वे इन्हें लोकप्रसिद्ध संज्ञा मानकर सीधे <span class="skt">विशेषणं विशेष्येण बहुलम्</span> <span class="ref-num">(२.१.५७)</span> और <span class="skt">सप्तमीविशेषणे बहुव्रीहौ</span> <span class="ref-num">(२.२.३५)</span> में प्रयुक्त करते हैं।</li>
+            <li><strong>लिङ्ग-वचन अन्वय (महाभाष्य ४.१.३ वा. ६):</strong> पतञ्जलि विशेषण-विशेष्य का अन्वय <strong>द्रव्य</strong> और <strong>गुण</strong> पर आश्रित बताते हैं—<span class="skt">“यदसौ द्रव्यं श्रितो भवति गुणः तस्य यल्लिङ्गं वचनं च तद्गुणस्यापि भवति”</span>।</li>
+            <li><strong>गुणवचन-योग्यता (महाभाष्य २.२.११):</strong> सभी वैशेषिक गुण विशेषण नहीं बन सकते—<strong>शुक्लः पटः</strong> मान्य है, किन्तु <strong>गन्धं चन्दनम्</strong> विशेषण-विशेष्य रूप में अमान्य है। केवल <strong>गुणवचन</strong> शब्दों में ही विशेषण बनने की शास्त्रीय योग्यता होती है।</li>
+          </ul>
+
+          <h3 id="sec-2-mbh">२.२ महाभाष्य (२.१.५७) : ‘कृष्णतिलाः’ बनाम ‘तिलकृष्णाः’ तथा वक्तृ-विवक्षा</h3>
+          <div class="callout callout-sutra">
+            <div class="callout-title">मूल महाभाष्य-वचन (अष्टाध्यायी २.१.५७ पर) :</div>
+            <p style="font-size: 16px; margin-bottom: 8px;"><span class="skt">“तिलाः प्राधान्येन विवक्षिता भवन्ति कृष्णो विशेषकत्वेन, तदा तिलाः प्रधानं कृष्णो विशेषणम्।”</span></p>
+            <ul class="notes-list" style="margin-bottom:0;">
+              <li>संस्कृत व्याकरण में नाम (Substantive) और विशेषण (Adjective) की सीमा निरपेक्ष नहीं, अपितु सन्दर्भाधीन एवं <strong>वक्तृ-विवक्षा (Speaker's intention)</strong> पर आश्रित है।</li>
+              <li>जब वक्ता <strong>तिल</strong> को मुख्य (विशेष्य) और <strong>कृष्ण</strong> को भेदक (विशेषण) विवक्षित करता है, तब <em>कृष्ण</em> उपसर्जन होकर पूर्व में आता है और <strong>कृष्णतिलाः</strong> रूप बनता है (आगे स्वर-प्रकरण <span class="ref-num">६.२.३</span> में भी उदाहृत)।</li>
+              <li>इसके विपरीत जब विवक्षा बदलकर <strong>कृष्ण</strong> (कृष्णद्रव्य/कृष्णवर्ण) को प्राधान्य और <strong>तिल</strong> को उसका विशेषक बनाया जाए, तब विशेषण-विशेष्य की भूमिका उलट जाने से पदक्रम-परिवर्तन (<strong>तिलकृष्णाः</strong> आदि) का शास्त्रीय विमर्श खड़ा होता है।</li>
+            </ul>
+          </div>
+
+          <h3 id="sec-2-kasika">२.३ काशिकावृत्ति एवं उसकी टीका-द्वयी — न्यास व पदमञ्जरी का विमर्श (२.१.५७)</h3>
+          <div class="grid-3">
+            <div class="card card-top-accent">
+              <span class="card-badge">काशिकावृत्ति (जयादित्य)</span>
+              <ul class="notes-list" style="margin-top:6px;">
+                <li><strong>सर्वमान्य लक्षण:</strong> <span class="skt">भेदकं विशेषणम्, भेद्यं विशेष्यम्</span>।</li>
+                <li><strong>‘विशेषणम्’ पद का प्रयोजन:</strong> प्रत्युदाहरण—<strong>तक्षकः सर्पः</strong> (यहाँ तक्षक व्यक्तिवाचक संज्ञा है, सामान्य भेदक नहीं)।</li>
+                <li><strong>‘विशेष्येण’ पद का प्रयोजन:</strong> प्रत्युदाहरण—<strong>लोहितस्तक्षकः</strong> (अविशिष्ट भेद्य का अभाव)।</li>
+                <li><strong>‘बहुलम्’ का प्रयोजन:</strong> व्यवस्थार्थम्।</li>
+              </ul>
+            </div>
+
+            <div class="card card-top-blue">
+              <span class="card-badge">न्यास (जिनेन्द्रबुद्धि)</span>
+              <ul class="notes-list" style="margin-top:6px;">
+                <li><strong>व्युत्पत्ति:</strong> <em>वि + शिष्लृ</em> + ल्युट् (करणे) → <span class="skt">विशिष्यतेऽनेनेति विशेषणम्</span>; ण्यत् (<span class="ref-num">३.१.१२४</span>, कर्मणि) → <span class="skt">विशिष्यत इति विशेष्यम् / भेद्यम्</span>।</li>
+                <li><strong>उभयपद-ग्रहण रहस्य:</strong> दोनों परस्पर भेदक-भेद्य (<span class="skt">प्रत्येकं विशेषणविशेष्यभूते</span>) होने पर ही समास—<strong>नीलोत्पलम्</strong> में परस्पर व्यावृत्ति है, पर <strong>वृक्षः शिंशपा</strong> में वृक्ष शिंशपा का व्यावर्तक नहीं।</li>
+                <li><strong>द्रव्य-प्राधान्य व उपसर्जन:</strong> द्रव्य (उत्पल) क्रिया-सिद्धि में साक्षात् उपकारी होने से प्रधान; गुण (नील) अप्रधान/उपसर्जन (<span class="skt">उपेत्य समीपे विशेष्ये स्वार्थं सृजतीति उपसर्जनम्</span>) होकर पूर्व में आता है (<em>नीलोत्पलम्</em>, न कि <em>उत्पलनीलम्</em>)।</li>
+                <li><strong>उभयगुण / उभयक्रिया:</strong> स्वाभाविक द्रव्य-प्राधान्य न होने से कोई भी उपसर्जन—<strong>कुब्जखञ्जः / खञ्जकुब्जः</strong>।</li>
+              </ul>
+            </div>
+
+            <div class="card card-top-teal">
+              <span class="card-badge">पदमञ्जरी (हरदत्त मिश्र)</span>
+              <ul class="notes-list" style="margin-top:6px;">
+                <li><strong>जाति बनाम गुण मानदण्ड:</strong> <span class="skt">उत्पत्तेः प्रभृत्या विनाशाज्जातिर्द्रव्यं न जहाति</span> (अतः जातिवाचक <em>उत्पल</em> जात्यात्मक द्रव्य/विशेष्य है); जबकि <span class="skt">गुणाः पुनः सत्येव द्रव्ये कदाचिदुपयन्ति, कदाचिदपयन्ति</span> (अतः गुण अप्रधान/विशेषण)।</li>
+                <li><strong>वैदिक चोदना-प्रमाण:</strong> <span class="skt">“श्वेतं छागमालभेत”</span>—श्वेत छाग न मिलने पर अन्य वर्ण के छाग से यज्ञ होगा, पर छाग के अभाव में श्वेत पिष्टपिण्डी से नहीं; अतः द्रव्य प्रधान व गुण अप्रधान।</li>
+                <li><strong>जाति-जाति महाविषयत्व:</strong> <strong>शिंशपावृक्षः</strong> में व्यापकता व दूर से प्रथम प्रतीति (महाविषयत्व) से <em>वृक्ष</em> प्रधान (उत्तरपद) और <em>शिंशपा</em> उपसर्जन (पूर्वपद)।</li>
+                <li><strong>अवयव-समुदाय सम्बन्ध:</strong> <span class="skt">कृष्णावयवसम्बन्धात् समुदाय एव कृष्ण उच्यते</span> (वर्णवाची पद की द्रव्यपरकता—न्यास व पदमञ्जरी दोनों में)।</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 id="sec-2-sk">२.४ सिद्धान्तकौमुदी एवं उसकी टीका-द्वयी — बालमनोरमा व तत्त्वबोधिनी का विमर्श</h3>
+          <div class="callout">
+            <ul class="notes-list" style="margin-bottom:0;">
+              <li><strong>सिद्धान्तकौमुदी वृत्ति (<span class="ref-num">२.१.५७</span>):</strong> <span class="skt">“भेदकं समानाधिकरणेन भेद्येन बहुलं प्राग्वत्”</span>।</li>
+              <li><strong>बालमनोरमा (वासुदेव दीक्षित) एवं तत्त्वबोधिनी (ज्ञानेन्द्र सरस्वती):</strong>
+                <ul>
+                  <li><span class="skt">विशिष्यते अनेनेति विशेषणम्</span> की व्युत्पत्ति एवं सामानाधिकरण्य की सूक्ष्म परिभाषा।</li>
+                  <li>दोनों पदों के क्रियावाची होने पर भी वक्तृ-विवक्षा से विशेषण-विशेष्यभाव की सिद्धि।</li>
+                  <li>विभिन्न समास-सूत्रों में <strong>पूर्वनिपातनियमार्थत्व</strong> (जैसे <span class="ref-num">२.१.६०–६२</span>) तथा वार्त्तिक-आधारित <strong>परनिपात</strong> (<span class="ref-num">२.२.३५–३७</span>) की पूर्ण प्रक्रियात्मक व्याख्या।</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3">
+          <h2><span class="sec-num">३</span> द्वितीय स्तर : पदक्रम-व्यभिचार / व्यतिक्रम एवं संभावित कारण</h2>
+
+          <div class="callout callout-sutra">
+            <div class="callout-title">सामान्य (औत्सर्गिक) पूर्वनिपात-नियम :</div>
+            <p style="margin-bottom:0;">
+              <span class="skt">प्रथमानिर्दिष्टं समास उपसर्जनम्</span> <span class="ref-num">(१.२.४३)</span> तथा <span class="skt">उपसर्जनं पूर्वम्</span> <span class="ref-num">(२.२.३०)</span> के बल पर <strong>कर्मधारय</strong> (<span class="ref-num">२.१.५७</span>) में <strong>विशेषण पूर्व में</strong> आता है (<em>नीलोत्पलम्</em>) और <strong>बहुव्रीहि</strong> में <span class="skt">सप्तमीविशेषणे बहुव्रीहौ</span> <span class="ref-num">(२.२.३५)</span> व <span class="skt">निष्ठा</span> <span class="ref-num">(२.२.३६)</span> से <strong>सप्तम्यन्त, विशेषण और निष्ठान्त का पूर्वनिपात</strong> होता है (<em>पीताम्बरः</em>, <em>कण्ठेकालः</em>, <em>प्राप्तोदकः</em>)। इसके विपरीत जहाँ <strong>विशेष्य पहले और विशेषण बाद में</strong> (या वैकल्पिक क्रम) आता है, वही <strong>पदक्रम-व्यतिक्रम / व्यभिचार</strong> है।
+            </p>
+          </div>
+
+          <h3 id="sec-3-kd">३.१ कर्मधारय समास में पदक्रम-व्यतिक्रम के प्रमुख सूत्र व स्थल</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:26%;">सूत्र / संख्या</th>
+                  <th style="width:22%;">उदाहरण</th>
+                  <th style="width:52%;">व्यतिक्रम का स्वरूप एवं टीका-टिप्पणी</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="skt">उपमितं व्याघ्रादिभिः सामान्याप्रयोगे</span> <span class="ref-num">(२.१.५६)</span></td>
+                  <td><strong>पुरुषव्याघ्रः</strong>,<br><strong>पुरुषसिंहः</strong></td>
+                  <td>सामान्य धर्म के अप्रयोग में <strong>उपमेय/विशेष्य (उपमितम्)</strong> प्रथमानिर्दिष्ट होकर पूर्व में आता है और उपमान (व्याघ्रादि) बाद में (जबकि <span class="ref-num">२.१.५५</span> <em>उपमानानि सामान्यवचनैः</em> में उपमान पूर्व में—<em>घनश्यामः</em>)।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">कुत्सितानि कुत्सनैः</span> <span class="ref-num">(२.१.५३)</span></td>
+                  <td>निन्द्य + निन्दावाचक</td>
+                  <td>निन्द्य (<strong>विशेष्य</strong>) का पूर्वनिपात और कुत्सनवाचक विशेषण का परनिपात।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">वृन्दारकनागकुञ्जरैः पूज्यमानम्</span> <span class="ref-num">(२.१.६२)</span></td>
+                  <td>गोवृन्दारकः आदि</td>
+                  <td><strong>बालमनोरमा:</strong> <span class="skt">“विशेषणसमासेनैव सिद्धे विशेष्यस्य पूर्वनिपातनियमार्थं सूत्रम्”</span>। सामान्य सूत्र (<span class="ref-num">२.१.५७</span>) से विशेषण पहले आता; यहाँ <strong>विशेष्य (पूज्यमानम्)</strong> को पूर्व रखने हेतु नियमार्थ सूत्र है।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">पोटायुवति...</span> <span class="ref-num">(२.१.६५)</span>,<br><span class="skt">प्रशंसावचनैश्च</span> <span class="ref-num">(२.१.६६)</span>,<br><span class="skt">युवा खलति...</span> <span class="ref-num">(२.१.६७)</span></td>
+                  <td><strong>गोमतल्लिका</strong>,<br><strong>युवखलतिः</strong></td>
+                  <td>जातिवाचक विशेष्य के साथ प्रशंसावाचक आदि विशेषणों के योग में <strong>विशेष्य का पूर्वनिपात</strong> होता है।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">मयूरव्यंसकादयश्च</span> <span class="ref-num">(२.१.७२)</span></td>
+                  <td><strong>मयूरव्यंसकः</strong></td>
+                  <td>आकृतिगण-आधारित विधान जहाँ विशेषण द्वितीय स्थान पर आता है (<em>व्यंसकश्चासौ मयूरश्च</em> — विशेषण <em>व्यंसक</em> उत्तरपद है)।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">कडाराः कर्मधारये</span> <span class="ref-num">(२.२.३८)</span></td>
+                  <td>कडार, गड्डुल, काण, खञ्ज आदि</td>
+                  <td>कर्मधारय में कडारादि विशेषण शब्दों का <strong>विकल्प से पूर्वनिपात</strong>; अतः पक्षान्तर में विशेष्य पहले और विशेषण बाद में प्रयुक्त होता है।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">राजदन्तादिषु परम्</span> <span class="ref-num">(२.२.३१)</span><br>तुलनात्मक: <span class="ref-num">२.१.६०–६१</span></td>
+                  <td><strong>राजदन्तः</strong> आदि</td>
+                  <td>राजदन्तादि गण में पूर्वनिपात-प्राप्त उपसर्जन का <strong>परनिपात</strong>। तुलना हेतु <span class="ref-num">२.१.६०</span> (<em>क्तेन नञ्विशिष्टेनानञ्</em>) व <span class="ref-num">२.१.६१</span> (<em>सन्महत्परमोत्तमोत्कृष्टाः पूज्यमानैः</em>) विशेषण-पूर्वनिपात को स्थिर (<em>पूर्वनिपातनियमार्थम्</em>) करते हैं।</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="sec-3-bv">३.२ बहुव्रीहि समास में पदक्रम-व्यतिक्रम के प्रमुख सूत्र, वार्त्तिक व स्थल</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:30%;">सूत्र / वार्त्तिक</th>
+                  <th style="width:22%;">उदाहरण</th>
+                  <th style="width:48%;">व्यतिक्रम (परनिपात) का स्वरूप</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="skt">वाहिताग्न्यादिषु</span> <span class="ref-num">(२.२.३७)</span></td>
+                  <td><strong>आहिताग्निः / अग्न्याहितः</strong></td>
+                  <td><span class="skt">निष्ठा</span> (<span class="ref-num">२.२.३६</span>) से प्राप्त निष्ठान्त विशेषण के नित्य पूर्वनिपात को आहिताग्न्यादि गण में वैकल्पिक कर <strong>परनिपात</strong> सिद्ध करता है।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">जातिकालसुखादिभ्यः परा निष्ठा वाच्या</span> <span class="ref-num">(वा. १४२२)</span></td>
+                  <td>जाति/काल/सुखादि + क्तान्त</td>
+                  <td>जाति, काल और सुखादि शब्दों के साथ बहुव्रीहि में निष्ठान्त विशेषण का <strong>परनिपात</strong>।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">गड्वादिभ्यः सप्तम्यन्तं परम्</span> <span class="ref-num">(महाभाष्य २.२.३५ वा. ४)</span></td>
+                  <td><strong>गडुकण्ठः</strong>, <strong>गडुशिराः</strong> (अन्यत्र <em>कण्ठगडुः</em>)</td>
+                  <td><span class="ref-num">२.२.३५</span> से सप्तम्यन्त का पूर्वनिपात प्राप्त होने पर गडु आदि शब्दों के बाद सप्तम्यन्त का <strong>परनिपात</strong>।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">प्रहरणार्थेभ्यः परे निष्ठासप्तम्यौ</span> <span class="ref-num">(वा. १४२५)</span></td>
+                  <td><strong>दण्डपाणिः</strong>, <strong>असिपाणिः</strong>, <strong>अस्युद्यतः</strong> (निषेध: <em>विवृतासिः</em>)</td>
+                  <td>आयुध/प्रहरणार्थक शब्दों के बाद सप्तम्यन्त (<em>पाणि</em>) तथा निष्ठान्त (<em>उद्यत</em>) पद का <strong>परनिपात</strong>।</td>
+                </tr>
+                <tr>
+                  <td><span class="skt">वा प्रियस्य</span> <span class="ref-num">(वा. १४२०, २.२.३५ पर)</span></td>
+                  <td><strong>गुडप्रियः / प्रियगुडः</strong> (एवं <em>शाकपार्थिवः</em>)</td>
+                  <td>बहुव्रीहि में <em>प्रिय</em> विशेषण का विकल्प से पूर्वनिपात व पक्षान्तर में <strong>परनिपात</strong>। बालमनोरमा (<span class="ref-num">२.१.६०</span>) के अनुसार यही वार्त्तिक <em>शाकप्रियः पार्थिवः → शाकपार्थिवः</em> के बहुव्रीहिगर्भ विशेषण-समास में <em>प्रिय</em> का परनिपात सिद्ध करता है।</td>
+                </tr>
+                <tr>
+                  <td><strong>उभयविशेषण-स्थल एवं <span class="skt">अल्पाच्तरम्</span></strong></td>
+                  <td>समान विशेषण-युग्म</td>
+                  <td>दोनों पद समान विशेषण होने पर बालमनोरमा <span class="skt">विशेषणत्वाविशेषात्</span> से किसी एक का पूर्वनिपात दिखाती है; साथ ही कम स्वर वाले पद को पूर्व रखने की <span class="skt">अल्पाच्तरम्</span> प्रवृत्ति भी कार्य करती है।</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="sec-3-reasons">३.३ पदक्रम-व्यतिक्रम के ६ संभावित शास्त्रीय एवं भाषावैज्ञानिक कारण (ऐसा क्यों हो रहा है?)</h3>
+          <div class="grid-2">
+            <div class="card">
+              <span class="card-badge">कारण १ • औपचारिक उपसर्जन-तन्त्र</span>
+              <h4>प्रथमानिर्दिष्ट-उपसर्जन नियम (१.२.४३)</h4>
+              <p>पाणिनि ने क्रम का आधार अर्थगत ‘विशेषणत्व’ को नहीं, बल्कि सूत्र में <strong>प्रथमानिर्दिष्ट</strong> पद के उपसर्जनत्व को बनाया है। जहाँ लोकप्रयोग में विशेष्य पहले दिखता है, वहाँ पाणिनि सूत्र में विशेष्य को ही प्रथमान्त (<em>उपमितम्</em>, <em>कुत्सितानि</em>, <em>पूज्यमानम्</em>) पढ़कर उसका पूर्वनिपात सिद्ध कर देते हैं।</p>
+            </div>
+
+            <div class="card">
+              <span class="card-badge">कारण २ • वक्तृ-विवक्षा की स्वतन्त्रता</span>
+              <h4>विवक्षाधीन प्रधानता–विशेषकता</h4>
+              <p>महाभाष्य (<span class="ref-num">२.१.५७</span>) के अनुसार प्रधानता और विशेषकता विवक्षाधीन हैं; अतः वक्ता जिस अर्थ को मुख्यता या गौणता देता है, पदक्रम उसी के अनुरूप परिवर्तित हो जाता है।</p>
+            </div>
+
+            <div class="card">
+              <span class="card-badge">कारण ३ • लोकप्रयोग-रक्षण</span>
+              <h4>लोकाश्रयत्व (प्रचलित प्रयोगों का अन्वाख्यान)</h4>
+              <p>कात्यायन और पतञ्जलि लोकव्यवहार को भाषा का प्रमुख नियामक मानते हैं। संस्कृत के जीवन्त प्रयोग में रूढ़ रूपों (<em>दण्डपाणिः</em>, <em>असिपाणिः</em>, <em>गडुकण्ठः</em>, <em>मयूरव्यंसकः</em>, <em>अग्न्याहितः</em>, <em>गोमतल्लिका</em>) के अन्वाख्यान हेतु <em>बहुलम्</em>, आकृतिगण और परनिपात-वार्त्तिक रचे गए।</p>
+            </div>
+
+            <div class="card">
+              <span class="card-badge">कारण ४ • द्रव्य-जाति-गुण समता व महाविषयत्व</span>
+              <h4>न्यास–पदमञ्जरी का तार्किक मानदण्ड</h4>
+              <p>दोनों पद गुण/क्रिया होने पर (<em>कुब्जखञ्जः / खञ्जकुब्जः</em>) द्रव्य-गुण विषमता का अभाव क्रम-विकल्प देता है; दोनों जातिवाचक होने पर (<em>शिंशपावृक्षः</em>) व्यापकता (<strong>महाविषयत्व</strong>) उत्तरपद को और विशिष्टता पूर्वपद को नियत करती है।</p>
+            </div>
+
+            <div class="card">
+              <span class="card-badge">कारण ५ • अर्थगत प्राधान्य-केन्द्रण</span>
+              <h4>विशिष्ट अर्थक्षेत्र (Semantic Salience)</h4>
+              <p>प्रशंसा (<em>गोमतल्लिका</em>), कुत्सा (<em>कुत्सितानि</em>), रूपक-उपमितत्व (<em>पुरुषव्याघ्रः</em>), प्रहरण/आयुध (<em>दण्डपाणिः</em>) तथा शरीर-विकार (<em>गडुकण्ठः</em>, <em>कडारादि</em>) में श्रोता का ध्यान सर्वप्रथम उस विशिष्ट वस्तु/आयुध पर जाने से वही पद प्रारम्भ में रूढ़ हो गया।</p>
+            </div>
+
+            <div class="card">
+              <span class="card-badge">कारण ६ • उद्देश्य-विधेय व ध्वन्यात्मक प्रवृत्ति</span>
+              <h4>बोध-क्रम, स्वर एवं उच्चारण-सौकर्य</h4>
+              <p>उद्देश्य-विधेय बोध-क्रम की रक्षा (<em>एकप्रसरताभङ्ग</em> परिहार व विधेयस्थल में समासनिषेध), समासस्वर का अर्थभेदक प्रभाव तथा <em>अल्पाच्तरम्</em> जैसी उच्चारण-सौकर्य की प्रवृत्तियाँ भी पदक्रम-व्यतिक्रम का कारण बनती हैं।</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section id="sec-4">
+          <h2><span class="sec-num">४</span> व्यापक शास्त्रीय परिप्रेक्ष्य : सामर्थ्य, वाक्य–समास भेद व त्रि-शास्त्रीय शाब्दबोध</h2>
+
+          <h3>४.१ चार पृष्ठभूमि-स्तम्भ</h3>
+          <ul class="notes-list">
+            <li><strong>पाणिनि की ‘उपसर्जन-दृष्टि’ बनाम पतञ्जलि की ‘अर्थप्रधानता-दृष्टि’:</strong> पाणिनि ने <span class="ref-num">१.२.४३–४४</span> द्वारा <strong>उपसर्जन</strong> को केन्द्र में रखा, जबकि पतञ्जलि (<span class="ref-num">२.१.६, २०, ४९</span>) ने अर्थप्रधानता से चतुर्विध विभाग किया—पूर्वपदार्थप्रधान (अव्ययीभाव), उत्तरपदार्थप्रधान (तत्पुरुष), अन्यपदार्थप्रधान (बहुव्रीहि) और उभयपदार्थप्रधान (द्वन्द्व)।</li>
+            <li><strong>‘बहुलम्’ का चातुर्विध्य (<span class="ref-num">२.१.५७</span>):</strong> <em>क्वचित्प्रवृत्तिः, क्वचिदप्रवृत्तिः, क्वचिद्विभाषा, क्वचिदन्यदेव</em> — इससे <strong>नीलोत्पलम्</strong> (विभाषा/वैकल्पिक), <strong>कृष्णसर्पः</strong> व <strong>लोहितशालिः</strong> (नित्य), <strong>रामो जामदग्न्यः</strong> (अप्रवृत्ति/निषेध), तथा वार्त्तिक <span class="skt">शाकपार्थिवादीनां सिद्धये उत्तरपदलोपस्योपसंख्यानम्</span> से <strong>शाकपार्थिवः</strong> (उत्तरपदलोप) सिद्ध होते हैं।</li>
+            <li><strong>विशेषणयोग-निषेध एवं अपवाद (<span class="ref-num">२.१.१</span>):</strong> <span class="skt">“सविशेषणानां वृत्तिर्न, वृत्तस्य वा विशेषणयोगो न”</span> के अनुसार <strong>ऋद्धस्य राजपुरुषः</strong> में <em>ऋद्धस्य</em> का <em>राजन्</em> से अन्वय निषिद्ध है; पर अपवाद <span class="skt">“गमकत्वात्सापेक्षत्वेऽपि समासः”</span> से <strong>देवदत्तस्य गुरुकुलम्</strong> सिद्ध होता है। वहीं नञ्समास (<strong>अब्राह्मणः</strong>) में पतञ्जलि का <em>निवृत्तपदार्थक</em> व भर्तृहरि–हेलाराज का <strong>आरोप-सिद्धान्त</strong> उत्तरपदार्थप्रधानता की रक्षा करता है।</li>
+            <li><strong>उद्देश्य-विधेयभाव तथा बहुव्रीहि-भेद:</strong> विधेयस्थल में समासनिषेध (<em>एकप्रसरताभङ्ग</em> दोष परिहार) मान्य है। बहुव्रीहि के दो भेद हैं—<strong>तद्गुणसंविज्ञान</strong> (<em>लम्बकर्णः</em>, <em>शुक्लवासाः</em>, <em>स्थूलयष्टिः</em> — गुण क्रिया में अन्वित) तथा <strong>अतद्गुणसंविज्ञान</strong> (<em>चित्रगुः</em>, <em>दृष्टसागरः</em>, <em>स्पृष्टविन्ध्यः</em> — गुण केवल उपलक्षण)।</li>
+          </ul>
+
+          <h3>४.२ वाक्य (व्यपेक्षा) बनाम समास (एकार्थीभाव) : ८ महाभाष्य-मानदण्ड</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:24%;">मानदण्ड</th>
+                  <th style="width:38%;">वाक्य — व्यपेक्षा (परस्पराकाङ्क्षा)</th>
+                  <th style="width:38%;">समास — एकार्थीभाव (एकीकृत वृत्ति)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>१. पदार्थोपस्थिति व अन्वय</strong></td>
+                  <td>पहले पृथक् पदार्थोपस्थिति, तदनन्तर आकाङ्क्षा से विशेषण-विशेष्यभाव।</td>
+                  <td>प्रथम क्षण में ही विशेषणविशेष्यभावापन्न एकीकृत अर्थ की उपस्थिति (<em>नीलोत्पलम्</em>, <em>राजपुरुषः</em>)।</td>
+                </tr>
+                <tr>
+                  <td><strong>२. विभक्ति</strong></td>
+                  <td>प्रत्येक पद में विभक्ति स्पष्ट विद्यमान (<em>राज्ञः पुरुषः</em>)।</td>
+                  <td>विभक्ति प्रायः लुप्त (<em>राजपुरुषः</em>); अपवाद—अलुक् समास (<em>कण्ठेकालः</em>, <em>गोषुचरः</em>)।</td>
+                </tr>
+                <tr>
+                  <td><strong>३. व्यवधान</strong></td>
+                  <td>दो पदों के मध्य तृतीय पद का व्यवधान सम्भव (<em>राज्ञः ऋद्धस्य पुरुषः</em>)।</td>
+                  <td>समस्त पद के मध्य किसी अन्य पद का व्यवधान निषिद्ध।</td>
+                </tr>
+                <tr>
+                  <td><strong>४. पदक्रम</strong></td>
+                  <td>अनियत (<em>राज्ञः पुरुषः</em> या <em>पुरुषः राज्ञः</em>)।</td>
+                  <td>सर्वथा नियत (<em>राजपुरुषः</em>)।</td>
+                </tr>
+                <tr>
+                  <td><strong>५. स्वर</strong></td>
+                  <td>प्रत्येक पद का पृथक् स्वर।</td>
+                  <td>सम्पूर्ण समस्त पद का एक एकीकृत स्वर।</td>
+                </tr>
+                <tr>
+                  <td><strong>६. वचन एवं लिङ्ग</strong></td>
+                  <td>प्रत्येक पद में स्पष्ट अभिव्यक्ति।</td>
+                  <td>सामान्यतः तिरोहित व नियमाधीन; विग्रह से स्पष्ट (विशिष्ट: <em>मासजातः</em>)।</td>
+                </tr>
+                <tr>
+                  <td><strong>७. बाह्य विशेषणयोग</strong></td>
+                  <td>स्वतन्त्र विशेषणयोग सम्भव।</td>
+                  <td>‘सविशेषणानां वृत्तिर्न’ से निषिद्ध; अपवाद—<em>देवदत्तस्य गुरुकुलम्</em>।</td>
+                </tr>
+                <tr>
+                  <td><strong>८. समुच्चय ‘च’</strong></td>
+                  <td>समुच्चयार्थ में ‘च’ का स्पष्ट प्रयोग सम्भव।</td>
+                  <td>चकार का अर्थ समासशक्ति में समाहित; मध्य में ‘च’ निषिद्ध।</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>४.३ त्रि-शास्त्रीय शाब्दबोध तुलना</h3>
+          <div class="grid-3">
+            <div class="card card-top-blue">
+              <span class="card-badge">वैयाकरण</span>
+              <h4>पतञ्जलि, भर्तृहरि, कौण्डभट्ट, नागेश</h4>
+              <ul class="notes-list">
+                <li><strong>शक्ति:</strong> एकार्थीभाव-सामर्थ्य एवं <strong>समुदायशक्ति</strong> (अवयवशक्ति मात्र अपर्याप्त)।</li>
+                <li><strong>बोध:</strong> विशेषणविशेष्यभावापन्न एकीकृत बोध (जहत्स्वार्था/अजहत्स्वार्था वृत्ति)।</li>
+                <li><strong>तर्क:</strong> केवल अवयवशक्ति से <em>चित्रगुः</em> (चित्रगोस्वामी) का बोध असम्भव।</li>
+              </ul>
+            </div>
+
+            <div class="card card-top-accent">
+              <span class="card-badge">नव्यनैयायिक</span>
+              <h4>जगदीश तर्कालङ्कार, गदाधर भट्टाचार्य</h4>
+              <ul class="notes-list">
+                <li><strong>शक्ति:</strong> <strong>व्यपेक्षा</strong> पर्याप्त; अवयवशक्ति + लक्षणा (असंख्य समासों में पृथक् शक्ति मानना गौरवदोष)।</li>
+                <li><strong>बोध:</strong> प्रथमान्तार्थमुख्यविशेष्यकबोध तथा कर्मधारय में <strong>नामार्थयोरभेदान्वय</strong>।</li>
+                <li><strong>तर्क:</strong> <em>चित्रगुः</em> में गो-पद से लक्षणा द्वारा अर्थबोध सम्भव।</li>
+              </ul>
+            </div>
+
+            <div class="card card-top-teal">
+              <span class="card-badge">पूर्वमीमांसक</span>
+              <h4>शबरस्वामी, कुमारिल भट्ट</h4>
+              <ul class="notes-list">
+                <li><strong>न्याय:</strong> <strong>निषादस्थपतिन्याय</strong> (<span class="ref-num">६.१.१२</span>) — अभिधा-प्राधान्य।</li>
+                <li><strong>बोध:</strong> <strong>कर्मधारय</strong> व द्वन्द्व लक्षणारहित; षष्ठीतत्पुरुष व अव्ययीभाव (<em>उपकुम्भम्</em>) लक्षणा-सापेक्ष।</li>
+                <li><strong>तर्क:</strong> <em>एतया निषादस्थपतिं याजयेत्</em> में कर्मधारय (विशेषण-विशेष्यभाव) को षष्ठीतत्पुरुष पर वरीयता।</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 5 -->
+        <section id="sec-5">
+          <h2><span class="sec-num">५</span> मूल शास्त्रीय ग्रन्थ एवं प्रामाणिक टीका-परम्परा (आकर-ग्रन्थ)</h2>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:18%;">शास्त्रीय वर्ग</th>
+                  <th style="width:22%;">मूल ग्रन्थ व रचयिता</th>
+                  <th style="width:30%;">प्रामाणिक टीकाएँ / सम्पादित संस्करण</th>
+                  <th style="width:30%;">शोध हेतु विशिष्ट प्रासङ्गिक अंश</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>मुनित्रय (सूत्र व महाभाष्य)</strong></td>
+                  <td><strong>अष्टाध्यायी</strong> (पाणिनि) एवं <strong>व्याकरणमहाभाष्य</strong> (पतञ्जलि, कात्यायन-वार्त्तिक सहित)</td>
+                  <td>(१) F. Kielhorn (Ed.), 3 Vols., BORI, Poona; (२) कैयट कृत <strong>प्रदीप</strong> व संस्कृत टीकाएँ (सं. भार्गवशास्त्री जोशी, 6 भाग); (३) पं. युधिष्ठिर मीमांसक (हिन्दी व्याख्या, रामलाल कपूर ट्रस्ट, बहालगढ़); (४) CASS, Poona — S. D. Joshi, <em>Samarthāhnika</em> (1968), Joshi & Roodbergen, <em>Avyayībhāvatatpuruṣāhnika</em> (1969), <em>Karmadhārayāhnika</em> (1971), <em>Tatpuruṣāhnika</em> (1973), <em>Bahuvrīhidvandvāhnika</em> (1974); (५) <em>The Aṣṭādhyāyī of Pāṇini</em>, Vols. V–VI (Munshiram Manoharlal)</td>
+                  <td><strong>स्तर १:</strong> कर्मधारयाह्निक (<span class="ref-num">२.१.५७</span>) में <em>कृष्णतिलाः</em> विवक्षा-विमर्श; <span class="ref-num">४.१.३</span> व <span class="ref-num">२.२.११</span> पर द्रव्य-गुण; समर्थाह्निक (<span class="ref-num">२.१.१</span>) में एकार्थीभाव व <em>सविशेषणानां वृत्तिर्न</em>। <strong>स्तर २:</strong> <span class="ref-num">२.१.५३–७२</span> तथा <span class="ref-num">२.२.३०–३८</span> में पूर्वनिपात-परनिपात वार्त्तिक।</td>
+                </tr>
+                <tr>
+                  <td><strong>अष्टाध्यायी वृत्ति-परम्परा</strong></td>
+                  <td><strong>काशिकावृत्ति</strong> (जयादित्य—अ. १–५; वामन—अ. ६–८)</td>
+                  <td>(१) <strong>न्यास/पञ्जिका</strong> (जिनेन्द्रबुद्धि) व <strong>पदमञ्जरी</strong> (हरदत्त मिश्र) सहित (सं. स्वामी द्वारिकादास शास्त्री व पं. कालिकाप्रसाद शुक्ल); (२) <strong>भावबोधिनी</strong> हिन्दी व्याख्या (डॉ. जयशङ्करलाल त्रिपाठी); (३) पं. शोभित मिश्र / पं. नारायण मिश्र, चौखम्बा; (४) Aryendra Sharma et al., Osmania University</td>
+                  <td><strong>स्तर १ (अत्यन्त प्रमुख):</strong> <span class="ref-num">२.१.५७</span> पर <em>भेदकं विशेषणम्, भेद्यं विशेष्यम्</em>, प्रत्युदाहरण; न्यास में व्युत्पत्ति, परस्पर भेदकता, द्रव्य-गुण उपसर्जनत्व, <em>कुब्जखञ्जः</em>; पदमञ्जरी में जाति-गुण भेद, <em>श्वेतं छागमालभेत</em> व <em>शिंशपावृक्षः</em>। <strong>स्तर २:</strong> <span class="ref-num">२.२.३१, ३५–३८</span>।</td>
+                </tr>
+                <tr>
+                  <td><strong>प्रक्रिया-सम्प्रदाय एवं नव्य-वैयाकरण टीकाएँ</strong></td>
+                  <td><strong>सिद्धान्तकौमुदी</strong>, <strong>प्रौढमनोरमा</strong> व <strong>शब्दकौस्तुभ</strong> (भट्टोजि दीक्षित); <strong>लघुशब्देन्दुशेखर</strong> (नागेश); <strong>लघुसिद्धान्तकौमुदी</strong> (वरदराज)</td>
+                  <td>(१) <em>सिद्धान्तकौमुदी</em> — <strong>बालमनोरमा</strong> (वासुदेव दीक्षित, सं. गोपाल शास्त्री नेने, चौखम्बा) व <strong>तत्त्वबोधिनी</strong> (ज्ञानेन्द्र सरस्वती, सं. भार्गवशास्त्री जोशी / गिरिधर शर्मा चतुर्वेदी, MLBD); (२) <em>प्रौढमनोरमा</em> — <strong>शब्दरत्न</strong> सहित (सीताराम शास्त्री / द्वारकाप्रसाद द्विवेदी, चौखम्बा); (३) <em>शब्दकौस्तुभ</em> (चौखम्बा 1933); (४) <em>लघुशब्देन्दुशेखर</em> — <strong>भैरवी/चन्द्रकला</strong> (भैरवमिश्र), गुरुप्रसाद शास्त्री व विश्वनाथ मिश्र (चौखम्बा); (५) <em>लघुसिद्धान्तकौमुदी</em> — <strong>भैमीव्याख्या</strong> भाग 4 (भीमसेन शास्त्री)</td>
+                  <td><strong>स्तर १ एवं २ (प्रक्रिया-आधार):</strong> बालमनोरमा व तत्त्वबोधिनी में <span class="ref-num">२.१.५७</span>, क्रियावाची विवक्षा, <span class="ref-num">२.१.६०–६२</span> (विशेष्य-पूर्वनिपात नियमार्थत्व), <span class="ref-num">२.२.३५–३८</span> में परनिपात वार्त्तिक तथा शेखरगत सूक्ष्म शङ्का-समाधान।</td>
+                </tr>
+                <tr>
+                  <td><strong>व्याकरण-दर्शन</strong></td>
+                  <td><strong>वाक्यपदीयम्</strong> — तृतीय काण्ड, <strong>वृत्तिसमुद्देश</strong> (भर्तृहरि); <strong>वैयाकरणभूषणसारः</strong> (कौण्डभट्ट); <strong>सिद्धान्तमञ्जूषा / परमलघुमञ्जूषा</strong> (नागेश)</td>
+                  <td>(१) <em>वाक्यपदीयम्</em> — <strong>प्रकीर्णप्रकाश</strong> (हेलाराज) व <strong>अम्बाकर्त्री</strong> (पं. रघुनाथ शर्मा, सम्पूर्णानन्द सं.वि.वि.); (२) K. A. Subramania Iyer (Deccan College, 1973); (३) <em>भूषणसार</em> — <strong>दर्पण</strong> (हरिवल्लभ), <strong>प्रभा</strong> (बालकृष्ण पञ्चोली), चौखम्बा एवं <strong>भैमी भाष्य</strong> (1969); (४) <em>परमलघुमञ्जूषा</em> — <strong>ज्योत्स्ना</strong> (पं. कालिकाप्रसाद शुक्ल, बड़ौदा 1961; सिद्धान्तमञ्जूषा 1977)</td>
+                  <td>वृत्ति, सामानाधिकरण्य, उपमान-कर्मधारय (VP 3.14.360–389), नञ्-आरोप (VP 3.14.262); कौण्डभट्ट में षड्विध समास, <em>भेद्यं विशेष्यम्</em> व समुदायशक्ति; नागेश में आसत्ति व शाब्दबोध-सहकारिकारण।</td>
+                </tr>
+                <tr>
+                  <td><strong>पूरक व्याकरण-ग्रन्थ</strong></td>
+                  <td><strong>सरस्वतीकण्ठाभरण</strong> व <strong>शृङ्गारप्रकाश</strong> (भोजदेव); <strong>प्रक्रियासर्वस्व</strong> (नारायण भट्ट); <strong>सुखबोधिनी</strong> (नीलकण्ठ वाजपेयी)</td>
+                  <td><em>सरस्वतीकण्ठाभरण</em> (अ. ३, पाद २–३), <em>शृङ्गारप्रकाश</em> (प्रथम प्रकाश), <em>प्रक्रियासर्वस्व</em> (केरलीय परम्परा), <em>सुखबोधिनी</em> (सिद्धान्तकौमुदी टीका)</td>
+                  <td>भोजदेव का समन्वित समास-सूत्र व शृङ्गारप्रकाश में विशेषण-विशेष्यभाव तथा उपसर्जन-प्रधानभाव का सामानाधिकरण्य; नारायण भट्ट की लोकप्रयोग-दृष्टि।</td>
+                </tr>
+                <tr>
+                  <td><strong>नव्यन्याय एवं पूर्वमीमांसा</strong></td>
+                  <td><strong>व्युत्पत्तिवाद</strong> (गदाधर); <strong>शब्दशक्तिप्रकाशिका</strong> (जगदीश); <strong>तत्त्वचिन्तामणि</strong> (गङ्गेश); <strong>न्यायवार्त्तिकतात्पर्यटीका</strong> (वाचस्पति मिश्र); <strong>पूर्वमीमांसा ६.१.१२</strong> (शाबरभाष्य/तन्त्रवार्त्तिक)</td>
+                  <td>(१) <em>व्युत्पत्तिवाद</em> — <strong>गूढार्थतत्त्वालोक</strong> (बच्चा झा, चौखम्बा 1976), <strong>अर्थदीपिका</strong> (शशिनाथ झा), <strong>आदर्श</strong> टीका (सुदर्शनाचार्य, सं. हरेराम त्रिपाठी, रा.सं.सं.), सं. राजनारायण शुक्ल (1935); (२) <em>शब्दशक्तिप्रकाशिका</em> — <strong>कृष्णाकान्ती</strong> व <strong>प्रबोधिनी</strong> (ढुण्ढिराज शास्त्री, चौखम्बा, KSS 109)</td>
+                  <td>गदाधर में प्रथमान्तार्थमुख्यविशेष्यकबोध व अभेदान्वय; जगदीश में समासलक्षण व अवयवशक्ति/लक्षणा; गङ्गेश में विशेषण बनाम उपलक्षण; वाचस्पति में कर्मधारय व <span class="ref-num">२.१.५७</span>; मीमांसा में <strong>निषादस्थपतिन्याय</strong>।</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SECTION 6 -->
+        <section id="sec-6">
+          <h2><span class="sec-num">६</span> आधुनिक प्रामाणिक पुस्तकें एवं मोनोग्राफ (सन्दर्भ-ग्रन्थ)</h2>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:5%;">क्र.</th>
+                  <th style="width:22%;">लेखक / सम्पादक</th>
+                  <th style="width:27%;">पुस्तक का नाम</th>
+                  <th style="width:20%;">प्रकाशन विवरण व वर्ष</th>
+                  <th style="width:26%;">शोध हेतु उपयोगिता</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>१</td><td><strong>M. Srimannarayana Murti</strong></td><td><em>Sanskrit Compounds: A Philosophical Study</em></td><td>Chowkhamba Sanskrit Series Office, Varanasi (Vol. 93), 1974 (xvi, 360 pp.)</td><td>समास-दर्शन पर मानक ग्रन्थ—कर्मधारय, बहुव्रीहि, एकार्थीभाव बनाम व्यपेक्षा व त्रि-शास्त्रीय मत।</td></tr>
+                <tr><td>२</td><td><strong>Siniruddha Dash</strong></td><td><em>The Syntax and Semantics of Sanskrit Nominal Compounds</em></td><td>University of Madras, 1995 (112 pp.)</td><td>नाम-समासों के वाक्यविन्यास व अर्थविज्ञान पर केन्द्रित (पुणे पीएच.डी. का परिष्कृत प्रकाशन)।</td></tr>
+                <tr><td>३</td><td><strong>आचार्य चारुदेव शास्त्री</strong></td><td>(क) <em>व्याकरणचन्द्रोदय</em> (कारक व समास / भाग ५); (ख) <em>Pāṇini Re-interpreted</em></td><td>मोतीलाल बनारसीदास, वाराणसी/दिल्ली (1990, 218 pp.)</td><td>पारम्परिक समासविधान तथा <em>Pāṇini Re-interpreted</em> के द्वितीय भाग में समस्त उपभेदों, अपवादों व मुनित्रय-अनुक्त प्रयोगों का संग्रह।</td></tr>
+                <tr><td>४</td><td><strong>प्रो. बनमाली बिश्वाल</strong></td><td><em>The Samāsaśaktinirṇaya of Kauṇḍa Bhaṭṭa (Ch. V of Vaiyākaraṇabhūṣaṇa)</em></td><td>Padmaja Prakashan, 1995</td><td>कौण्डभट्ट के समासशक्तिनिर्णय का समालोचनात्मक सम्पादन व समुदायशक्ति-विवेचन।</td></tr>
+                <tr><td>५</td><td><strong>प्रो. मिथिलेश चतुर्वेदी</strong></td><td><em>Vṛttisamuddeśa of Bhartṛhari's Vākyapadīya: A Study</em></td><td>Shivalik Prakashan, Delhi, 2001</td><td>भर्तृहरि के वृत्तिसमुद्देश में समास, उपमान-कर्मधारय, सामानाधिकरण्य व विशेषण-विशेष्यभाव।</td></tr>
+                <tr><td>६</td><td><strong>आचार्य भीमसेन शास्त्री</strong></td><td>(क) <em>लघुसिद्धान्तकौमुदी — भैमीव्याख्या</em> (भाग ४); (ख) <em>वैयाकरणभूषणसार — भैमी भाष्य</em></td><td>भैमी प्रकाशन (चतुर्थ सं. 2007; भूषणसार 1969)</td><td>महाभाष्य-काशिका-शेखर मन्थन व ५०–६० अतिरिक्त समास-सूत्रों की विशद हिन्दी व्याख्या (<span class="ref-num">२.१.५७</span> बहुलार्थ व <em>भेदक-भेद्य</em> हेतु अत्यन्त उपयोगी)।</td></tr>
+                <tr><td>७</td><td><strong>पं. वेपत्तूरु सुब्रह्मण्य शास्त्री</strong></td><td><em>शाब्दतरङ्गिणी (Semantics of Sanskrit)</em></td><td>Dvaita Vedanta Studies and Research Foundation, 2006 (संस्कृत, 336 pp.)</td><td>व्याकरण, न्याय व मीमांसा के शाब्दबोध-सिद्धान्तों का प्रामाणिक संस्कृत संश्लेषण।</td></tr>
+                <tr><td>८</td><td><strong>पद्मश्री डॉ. कपिलदेव द्विवेदी</strong></td><td><em>अर्थविज्ञान और व्याकरण-दर्शन</em></td><td>प्रथम सं. 1952; द्वितीय सं. 2008 (404 pp.)</td><td>हिन्दी में अर्थविज्ञान और व्याकरण-दर्शन का सरल व प्रामाणिक मानक ग्रन्थ।</td></tr>
+                <tr><td>९</td><td><strong>K. Kunjunni Raja</strong></td><td><em>Indian Theories of Meaning</em></td><td>Adyar Library, Madras (1963; 2002 सं.)</td><td>अभिहितान्वय, अन्विताभिधान, शब्दशक्ति, लक्षणा व समासार्थ का तुलनात्मक मानक ग्रन्थ।</td></tr>
+                <tr><td>१०</td><td><strong>श्री जी. महाबलेश्वर भट्ट</strong></td><td><em>समासः</em></td><td>संस्कृत माध्यम</td><td>पाणिनीय समास-प्रक्रिया को विशुद्ध संस्कृत में क्रमबद्ध समझाने वाली पुस्तक।</td></tr>
+                <tr><td>११</td><td><strong>K. V. Abhyankar</strong></td><td><em>A Dictionary of Sanskrit Grammar</em></td><td>पारिभाषिक व्याकरणकोश</td><td>कर्मधारय, बहुव्रीहि, उपसर्जन, सामर्थ्य आदि पारिभाषिक शब्दों की प्रामाणिक व्याख्या।</td></tr>
+                <tr><td>१२</td><td><strong>George Cardona</strong> एवं <strong>Paul Kiparsky</strong></td><td>(क) <em>Pāṇini: A Survey of Research</em> (1976); <em>Pāṇini: His Work and Its Traditions</em> (1997); <em>Recent Research</em> (2004); (ख) <em>Some Theoretical Problems in Pāṇini's Grammar</em> (1982)</td><td>(क) Mouton / MLBD, Delhi; (ख) BORI, Poona</td><td>पाणिनीय शोध-सर्वेक्षण, सामर्थ्य एवं बहुव्रीहि-तत्पुरुष के सैद्धान्तिक प्रश्नों हेतु।</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p><strong>अतिरिक्त सहायक ग्रन्थ:</strong> ऐतिहासिक काल-निर्णय हेतु <strong>पं. युधिष्ठिर मीमांसक</strong> का <em>संस्कृत व्याकरणशास्त्र का इतिहास</em> (तीन भाग, रामलाल कपूर ट्रस्ट, बहालगढ़) तथा सामान्य हिन्दी सन्दर्भ हेतु <strong>डॉ. बाबूराम सक्सेना</strong> की <em>संस्कृत व्याकरण प्रवेशिका</em> (समास-विचार प्रकरण)।</p>
+        </section>
+
+        <!-- SECTION 7 -->
+        <section id="sec-7">
+          <h2><span class="sec-num">७</span> पूर्ववर्ती शोधप्रबन्ध (Ph.D. / M.Phil.) एवं शोध-रिक्तता</h2>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:5%;">क्र.</th>
+                  <th style="width:20%;">शोधकर्ता</th>
+                  <th style="width:31%;">शोधप्रबन्ध का शीर्षक</th>
+                  <th style="width:22%;">उपाधि, वि.वि. एवं वर्ष</th>
+                  <th style="width:22%;">विषय से सम्बन्ध</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>१</td><td><strong>Siniruddha Dash</strong></td><td><em>The Syntax and Semantics of Sanskrit Nominal Compounds</em></td><td>Ph.D., पुणे वि.वि. (निर्देशक: प्रो. एस.डी. जोशी व प्रो. प्रोबल दासगुप्ता), 1986</td><td>अनित्य समास, प्रधान तत्पुरुष व नाम-समासों के अर्थतत्त्व।</td></tr>
+                <tr><td>२</td><td><strong>Mridula Goswami</strong></td><td><em>Studies on Samāsa of Sanskrit Grammar (with a Special Reference to Pāṇinian School)</em></td><td>Ph.D., G. U. (प्रो. सुदेष्णा भट्टाचार्य), 2017 (शोधगंगा)</td><td>अ. २–३ में कर्मधारय, बहुव्रीहि व सामर्थ्य पर स्वतन्त्र खण्ड।</td></tr>
+                <tr><td>३</td><td><strong>M. Srimannarayana Murti</strong></td><td><em>Sanskrit Compounds: A Philosophical Study</em></td><td>Ph.D., एस.वी. वि.वि., तिरुपति, 1971</td><td>समास के दार्शनिक स्वरूप पर आधारभूत शोधकार्य।</td></tr>
+                <tr><td>४</td><td><strong>J. A. F. Roodbergen</strong></td><td><em>Patañjali's Vyākaraṇa-Mahābhāṣya: Bahuvrīhidvandvāhnika</em></td><td>Ph.D., पुणे वि.वि., 1971</td><td><strong>स्तर २ हेतु अत्यन्त उपयोगी:</strong> <span class="ref-num">२.२.२३–३८</span> (<em>सप्तमीविशेषणे</em>, <em>निष्ठा</em>, <em>वाहिताग्न्यादिषु</em>, <em>कडाराः</em>)।</td></tr>
+                <tr><td>५</td><td><strong>अर्चना कुमारी</strong></td><td><em>Samāsādhikārīyasūtrāṇyadhikṛtya Siddhāntaratnākara-Manoramāṭīkayoḥ Tulanātmakamadhyayanam</em></td><td>विद्यावारिधि, केन्द्रीय संस्कृत वि.वि. (प्रदीप कुमार पाण्डेय), 2020/2021</td><td>समासाधिकार पर सिद्धान्तरत्नाकर व प्रौढमनोरमा की तुलना (शोधगंगा)।</td></tr>
+                <tr><td>६</td><td><strong>अरुण भट्ट</strong></td><td><em>A Critical Edition and Study of Samāsaprakaraṇa of Sukhabodhinī</em></td><td>विद्यावारिधि, केन्द्रीय संस्कृत वि.वि. (कर्नाटक परिसर), 2020</td><td>सिद्धान्तकौमुदी की सुखबोधिनी टीका के समास-प्रकरण का सम्पादन व अध्ययन।</td></tr>
+                <tr><td>७</td><td><strong>पङ्कज राउल</strong></td><td>(क) <em>व्याकरणसिद्धान्तसुधानिधौ समर्थाह्निकसमीक्षणम्</em> (M.Phil., 2021); (ख) <em>व्याकरणसिद्धान्तसुधानिधौ समाससूत्राणां समीक्षात्मकमध्ययनम्</em> (Ph.D.)</td><td>संस्कृत एवं दर्शन विभाग, RKMVERI</td><td>व्याकरणसिद्धान्तसुधानिधि के आलोक में समर्थाह्निक व समास-सूत्र।</td></tr>
+                <tr><td>८</td><td><strong>उत्तम घोष</strong></td><td><em>श्रीशिवरामेन्द्रसरस्वतीकृत-महाभाष्यसिद्धान्तरत्नप्रकाशदिशा समर्थाह्निकाध्ययनम्</em></td><td>M.Phil., RKMVERI, 2021</td><td>महाभाष्य की रत्नप्रकाश टीका से एकार्थीभाव, व्यपेक्षा व विशेषणयोग।</td></tr>
+                <tr><td>९</td><td><strong>विजय प्रसाद त्रिपाठी</strong> एवं <strong>प्रफुल्ल गिरिधर झा</strong></td><td><em>Study of Compounds</em> (संस्कृत माध्यम के दोनों पृथक् शोधप्रबन्ध)</td><td>विद्यावारिधि, क्रमशः सम्पूर्णानन्द सं.वि.वि. (1975) व का.सिं. दरभंगा सं.वि.वि. (1975)</td><td>पारम्परिक संस्कृत विद्यापीठों की शुद्ध शास्त्रीय शैली।</td></tr>
+                <tr><td>१०</td><td><strong>V. V. Bhandare</strong></td><td><em>Samāsa and Root Chapters of Pāṇini's Aṣṭādhyāyī</em></td><td>Ph.D., मुम्बई वि.वि., 1983</td><td>कर्मधारय, उपपदतत्पुरुष व समास-संरचना की परीक्षा।</td></tr>
+                <tr><td>११</td><td><strong>Gayathri Preetha</strong></td><td><em>A Study of Samāsasvara and Samāsānta Suffixation in the Aṣṭādhyāyī of Pāṇini</em></td><td>Ph.D., मद्रास वि.वि. (शोधगंगा/NDL)</td><td>कर्मधारय बनाम बहुव्रीहि में समासस्वर व समासान्त परिवर्तन।</td></tr>
+                <tr><td>१२</td><td><strong>पूरक शोधकार्य (शोधगंगा)</strong></td><td>(क) <em>Annambhaṭṭa's Mitākṣarā Vṛtti on Kāraka and Samāsa</em>; (ख) <em>Rules of Verbal Cognition w.r.t. Vyutpattivāda</em> (केरल वि.वि.); (ग) <em>Vyutpattivāda from Perspective of Vyākaraṇa</em> (CSU)</td><td>Ph.D. / विद्यावारिधि (शोधगंगा)</td><td>मिताक्षरा वृत्ति तथा गदाधर के व्युत्पत्तिवाद की व्याकरणशास्त्रीय परीक्षा।</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout callout-success">
+            <div class="callout-title">स्पष्ट शोध-रिक्तता (Research Gap — प्रस्तावना में उल्लेखनीय) :</div>
+            <p style="margin-bottom:0;">
+              पूर्ववर्ती शोधप्रबन्ध या तो सम्पूर्ण समास-प्रकरण के सामान्य सर्वेक्षण (मृदुला गोस्वामी, भण्डारे) पर केन्द्रित हैं, अथवा किसी एक टीका के सम्पादन/समीक्षा (अर्चना कुमारी, अरुण भट्ट, पङ्कज राउल) पर। उपलब्ध अभिलेखों में किसी एक शोधप्रबन्ध ने <strong>(क) महाभाष्य–न्यास–पदमञ्जरी–बालमनोरमा–तत्त्वबोधिनी के आलोक में विशेषण-विशेष्यभाव के निर्धारण</strong>, तथा <strong>(ख) कर्मधारय और बहुव्रीहि समासों में पदक्रम-व्यतिक्रम (विशेष्य-पूर्वनिपात/विशेषण-परनिपात) एवं उसके कारणों</strong> का समेकित द्वि-स्तरीय शास्त्रीय विवेचन नहीं किया है।
+            </p>
+          </div>
+        </section>
+
+        <!-- SECTION 8 -->
+        <section id="sec-8">
+          <h2><span class="sec-num">८</span> प्रमुख शोधपत्र एवं पत्रिका-आलेख</h2>
+
+          <h3>८.१ स्तर १ एवं स्तर २ (विशेषण-विशेष्य निर्धारण, उपसर्जन व कर्मधारय–बहुव्रीहि पदक्रम-व्यतिक्रम) पर सीधे केन्द्रित</h3>
+          <ol class="notes-list">
+            <li><strong>S. D. Joshi (1966)</strong> — <em>“Adjectives and Substantives as a Single Class in the ‘Parts of Speech’”</em>, <em>Journal of the University of Poona</em>, Vol. 25, pp. 19–30 (CASS Class A, No. 9)। <strong>[स्तर १ हेतु अनिवार्य]</strong> संस्कृत में विशेषण-विशेष्य के सन्दर्भाधीन एक-वर्गत्व का विवेचन।</li>
+            <li><strong>Siniruddha Dash (1987)</strong> — <em>“Adjectives and Substantives as Separate Categories in Sanskrit”</em>, <em>Lokaprajñā</em>, Vol. 1(1), pp. 90–96। प्रो. जोशी (1966) के प्रतिपक्ष में विशेषण व विशेष्य की पृथक् वर्ग-चेतना।</li>
+            <li><strong>Sanjeev Panchal & Amba Kulkarni (2018)</strong> — <em>“Yogyatā as an Absence of Non-Congruity”</em>, <em>Computational Sanskrit & Digital Humanities</em> (17th WSC), D K Publishers, New Delhi। पाणिनि व पतञ्जलि (<span class="ref-num">४.१.३</span>, <span class="ref-num">२.२.११</span> — <em>शुक्लः पटः</em> बनाम <em>गन्धं चन्दनम्</em>) का सटीक विश्लेषण।</li>
+            <li><strong>Maria Piera Candotti & Tiziana Pontillo (2019, 2022, 2024):</strong>
+              <ul>
+                <li><em>“Lexical Subordination and Compounding: Pāṇini's Focusing on the Non-Head”</em>, <em>Studi e Saggi Linguistici</em>, 57(2), 2019, pp. 11–43 (<span class="ref-num">१.२.४३–४४</span> उपसर्जन-तन्त्र)।</li>
+                <li><em>“Dispensing with Zero in the Analysis of Sanskrit Bahuvrīhi”</em>, <em>JSAL</em>, 12(1), 2022, pp. 1–22।</li>
+                <li><strong><em>“Constituent-Order in Sanskrit Bahuvrīhi Compounds: The Role of the Qualifier”</em> (2024) — [स्तर २ बहुव्रीहि क्रम-व्यतिक्रम हेतु सीधे प्रासङ्गिक]</strong>।</li>
+                <li><em>“Once Again on Speaker's Intention (vivakṣā): Bhartṛhari's Speculation on the Compounds of the śastrīśyāma-type (VP 3.14.360–389)”</em>, De Gruyter, 2024।</li>
+              </ul>
+            </li>
+            <li><strong>Davide Mocci (2019, 2023, 2024):</strong>
+              <ul>
+                <li>Davide Mocci & Tiziana Pontillo (2019), <em>“Predication in Aṣṭādhyāyī 2.1.56: Syntactic Analysis of a Karmadhāraya Compound”</em>, <em>Aevum</em>, 93(1), pp. 3–38 (<em>उपमितं व्याघ्रादिभिः</em> में विशेष्य-पूर्वनिपात)।</li>
+                <li>Davide Mocci (2023), <em>“Pāṇini and the Non-Head (upasarjana) of Attributive Endocentric Compounds”</em>, <em>Bhasha</em>, 2(2), pp. 279–316।</li>
+                <li><strong><em>“The Internal Order of Sanskrit Compounds”</em>, <em>Studies in the History of the Language Sciences</em>, Vol. 133, John Benjamins, 2024 — [स्तर २ आन्तरिक पदक्रम हेतु अत्यन्त प्रासङ्गिक]</strong>।</li>
+              </ul>
+            </li>
+            <li><strong>गोपीकृष्णन् रेघु (2024)</strong> — <em>“Prathamānirdiṣṭaṃ samāsa upasarjanam”</em>, <em>International Journal of Sanskrit Research</em>, Vol. 10, 2024।</li>
+            <li><strong>श्री बालशास्त्री</strong> — <em>“तद्गुणसंविज्ञानो बहुव्रीहिः”</em>, <em>सागरिका</em> (सागर वि.वि.), वर्ष २५, अंक ४ – वर्ष २६, अंक १, पृ. ४५–४८।</li>
+            <li><strong>Sudarshan Gautam & Sukhada (2026)</strong> — <em>“Compound Formation and Representation for Computational Processing”</em>, <em>Shodoznavstvo / The Oriental Studies</em>, No. 97, pp. 183–228 (<em>सविशेषणानां वृत्तिर्न</em> एवं नागेश-सम्मत आसत्ति)।</li>
+            <li><strong>Kapil Deo (1964/1965)</strong> — <em>“Upamāna, Upameya and Sāmānyavacana according to the Vākyapadīya”</em>।</li>
+          </ol>
+
+          <h3>८.२ एकार्थीभाव, समासशक्ति, नञ्समास एवं न्याय–मीमांसा विमर्श पर पूरक शोधपत्र</h3>
+          <ol class="notes-list">
+            <li><strong>श्रीमद् आदित्यनाथ भट्टाचार्य</strong> — <em>समासवृत्ति एवं समासशक्ति पर ३३-पृष्ठीय संस्कृत शोधनिबन्ध</em>, <em>सारस्वती सुषमा</em> (सम्पूर्णानन्द सं.वि.वि., वाराणसी), वर्ष ३८, अंक १–२, पृ. ११–४३ (२५ शास्त्रीय बिन्दु: समुदायशक्ति, विधेयस्थल में समासनिषेध, विशेषण-सापेक्ष विशेषण का समास-निवारण आदि)।</li>
+            <li><strong>V. N. Jha (1991)</strong> — <em>“On Ekārthībhāva and Vyapekṣā”</em>, <em>Prof. S. D. Joshi Felicitation Volume</em>, Univ. of Michigan, pp. 209–230 (<em>चित्रगुः</em> विवाद व <em>एकप्रसरताभङ्ग</em>)।</li>
+            <li><strong>S. D. Joshi (1980–1981)</strong> — <em>“Kauṇḍa Bhaṭṭa on the Meaning of Compounds”</em>, Vol. 44–45, pp. 369–389।</li>
+            <li><strong>Brendan S. Gillon (1993/1994)</strong> — <em>“Bhartṛhari's Solution to the Problem of Asamartha Compounds”</em>, <em>Études Asiatiques</em>, 47(1), pp. 117–133 (पुनर्मुद्रित: MLBD, 1994)।</li>
+            <li><strong>Devulapalli Koushik Suraj & Pavankumar Satuluri (2026)</strong> — <em>“A Mīmāṃsā-Based Framework for Disambiguating Compounds in Sanskrit”</em>, <em>ISCLS 2026</em> (ACL Anthology — निषादस्थपतिन्याय <span class="ref-num">६.१.१२</span>)।</li>
+            <li><strong>Małgorzata Sulich-Cowley (2023 & 2026)</strong> — (क) <em>“From nivṛttapadārthaka to āropa”</em> (2023—नञ्समास में आरोप-सिद्धान्त); (ख) <em>“Headedness in Sanskrit Adverbial Compounds”</em>, <em>Roczniki Humanistyczne</em>, 74(9), Nov 2026, pp. 227–246।</li>
+            <li><strong>देवनाथ त्रिपाठी (2017)</strong> — <em>“व्याकरणशास्त्र में समास, समासभेद, एवं समासदर्शन”</em>, <em>NJHSR</em>, Vol. 1, Issue 15, pp. 54–57।</li>
+            <li><strong>संस्कृत पत्रिकाओं के अन्य प्रमुख आलेख:</strong> डॉ. रामबाबू (2024, <em>The Anveshan</em>, Vol. 8[2], pp. 103–106) द्वारा संकलित—<strong>श्री कृष्णमोहन शास्त्री</strong> (<em>समासवृत्तिविचारः</em>, <em>सारस्वती सुषमा</em> वर्ष ८, पृ. ४९–५४), <strong>श्री वनमाली विश्वाल</strong> (<em>समासोपरि वृत्त्यर्थ विचारे नागेशः</em>, <em>सागरिका</em> २८/४, पृ. ७७–८०), <strong>श्री बाबूलाल मिश्र</strong> (<em>समासशक्तिविचारः</em>, <em>संगमनी</em> २८/२, पृ. ११–१४), <strong>ठाकुर दत्त जोशी</strong> (<em>समास एवं प्रत्यय में लक्षणा</em>, <em>परमार्थ सुधा</em> ६/२, पृ. ३८–४२), <strong>केशवचन्द्र दाश</strong> (<em>समासः</em>, <em>परिशीलनम्</em> २, पृ. ४५; <em>Lokaprajñā</em> 1988); साथ ही <strong>धर्मपाल (2018)</strong> (<em>सरस्वतीकण्ठाभरण</em>), <strong>अरुण भट्ट</strong> (<em>अहोरात्र समासविमर्शः</em>), <strong>M. Srimannarayana Murti (1987–88)</strong> (<em>Intention of the Speaker According to Grammarians</em>, <em>SVUOJ</em> 30–31, pp. 20–34—विवक्षा हेतु उपयोगी) तथा <strong>John J. Lowe (2015)</strong> (<em>The Syntax of Sanskrit Compounds</em>, <em>Language</em> 91[3], pp. 71–115)।</li>
+          </ol>
+        </section>
+
+        <!-- SECTION 9 -->
+        <section id="sec-9">
+          <h2><span class="sec-num">९</span> संशोधित पञ्चाध्यायात्मक योजना एवं वर्तमान सेमेस्टर स्वाध्याय-कार्ययोजना</h2>
+
+          <h3>९.१ द्वि-स्तरीय शोध हेतु संशोधित अध्याय-योजना (अगले सेमेस्टर के लेखन हेतु)</h3>
+
+          <div class="chapter-card">
+            <div class="chapter-head">प्रथम अध्याय — उपोद्घात : पाणिनीय समास-विधान एवं विशेषण-विशेष्यभाव की पृष्ठभूमि</div>
+            <p style="margin-bottom:0;">समास का स्वरूप, सामर्थ्य (<span class="ref-num">२.१.१</span>), एकार्थीभाव बनाम व्यपेक्षा, वाक्य-समास में विशेषण-विशेष्यभाव का ज्ञानात्मक अन्तर; अष्टाध्यायी में विशेषण-विशेष्य की अपरिभाषित स्थिति, पतञ्जलि का द्रव्य-गुण व गुणवचन-योग्यता सिद्धान्त (<span class="ref-num">४.१.३, २.२.११</span>) तथा उपसर्जन-पूर्वनिपात (<span class="ref-num">१.२.४३, २.२.३०</span>) की भूमिका।</p>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">द्वितीय अध्याय (स्तर १) — विशेषण-विशेष्यभाव का निर्धारण : महाभाष्य, काशिका-द्वयी एवं कौमुदी-द्वयी विमर्श</div>
+            <p style="margin-bottom:0;"><span class="ref-num">२.१.५७</span> में <em>कृष्णतिलाः–तिलकृष्णाः</em> का महाभाष्यगत वक्तृ-विवक्षा सिद्धान्त; काशिका–न्यास–पदमञ्जरी विमर्श (<em>भेदक-भेद्य</em>, व्युत्पत्ति, प्रत्युदाहरण, परस्पर भेदकता, द्रव्य-प्राधान्य, जाति की अवियोज्यता, <em>श्वेतं छागमालभेत</em>, <em>कुब्जखञ्जः</em>, <em>शिंशपावृक्षः</em>); तथा सिद्धान्तकौमुदी–बालमनोरमा–तत्त्वबोधिनी में क्रियावाची उभयपद विवक्षा एवं <em>बहुलम्</em> चातुर्विध्य।</p>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">तृतीय अध्याय (स्तर २ — खण्ड क) — कर्मधारय समास में पदक्रम-व्यवस्था एवं व्यतिक्रम-विमर्श</div>
+            <p style="margin-bottom:0;">सामान्य विशेषण-पूर्वनिपात (<span class="ref-num">२.१.५७ + १.२.४३ + २.२.३०</span>) व नियमार्थ सूत्र (<span class="ref-num">२.१.६०–६१</span>); विशेष्य-पूर्वनिपात व विशेषण-परनिपात के स्थल—<span class="ref-num">२.१.५६</span> (<em>पुरुषव्याघ्रः</em>), <span class="ref-num">२.१.५३</span> (<em>कुत्सितानि</em>), <span class="ref-num">२.१.६२</span> (<em>पूज्यमानम्</em>—बालमनोरमा), <span class="ref-num">२.१.६५–६७</span> (<em>गोमतल्लिका</em>, <em>युवखलतिः</em>), <span class="ref-num">२.१.७२</span> (<em>मयूरव्यंसकः</em>), <span class="ref-num">२.२.३८</span> (<em>कडाराः कर्मधारये</em>) एवं <span class="ref-num">२.२.३१</span> (<em>राजदन्तादिषु परम्</em>)।</p>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">चतुर्थ अध्याय (स्तर २ — खण्ड ख) — बहुव्रीहि समास में पदक्रम-व्यवस्था, व्यतिक्रम एवं संभावित कारण-मीमांसा</div>
+            <p style="margin-bottom:0;">सामान्य नियम (<span class="ref-num">२.२.३५–३६</span> व व्यधिकरण ज्ञापन <em>कण्ठेकालः</em>); बहुव्रीहि व्यतिक्रम सूत्र व वार्त्तिक—<span class="ref-num">२.२.३७</span> (<em>वाहिताग्न्यादिषु</em>), वा. १४२२ (<em>जातिकालसुखादिभ्यः</em>), <em>गड्वादिभ्यः सप्तम्यन्तं परम्</em> (<em>गडुकण्ठः</em>), वा. १४२५ (<em>प्रहरणार्थेभ्यः</em>—<em>दण्डपाणिः, असिपाणिः, अस्युद्यतः</em>), वा. १४२० (<em>वा प्रियस्य</em>—<em>गुडप्रियः/प्रियगुडः</em>), उभयविशेषण व <em>अल्पाच्तरम्</em>; तथा व्यतिक्रम के छहों कारणों का समेकित विश्लेषण।</p>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">पञ्चम अध्याय — तुलनात्मक शाब्दबोध-विमर्श एवं उपसंहार</div>
+            <p style="margin-bottom:0;"><em>सविशेषणानां वृत्तिर्न</em> व अपवाद (<em>गमकत्वात्सापेक्षत्वेऽपि समासः</em>), तद्गुणसंविज्ञान बनाम अतद्गुणसंविज्ञान बहुव्रीहि, तथा वैयाकरण (एकार्थीभाव), नव्यनैयायिक (व्यपेक्षा–अभेदान्वय) व पूर्वमीमांसक (निषादस्थपतिन्याय) दृष्टियों का उपसंहारात्मक समन्वय एवं मौलिक निष्कर्ष।</p>
+          </div>
+
+          <h3>९.२ वर्तमान सेमेस्टर हेतु क्रमबद्ध स्वाध्याय-चेकलिस्ट (Reading Roadmap)</h3>
+          <div class="progress-bar-wrap">
+            <span id="progressText">स्वाध्याय प्रगति: 0 / 4 चरण पूर्ण</span>
+            <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          </div>
+
+          <ul class="checklist" id="readingChecklist">
+            <li class="checklist-item">
+              <input type="checkbox" id="step1" />
+              <label for="step1">
+                <span class="check-title">चरण १ — प्रक्रियात्मक आधार सुदृढ़ करना (सिद्धान्तकौमुदी + बालमनोरमा + तत्त्वबोधिनी)</span>
+                तत्पुरुष–कर्मधारय (<span class="ref-num">२.१.५३–७२, २.२.३८</span>) एवं बहुव्रीहि पूर्वनिपात (<span class="ref-num">२.२.३५–३७</span> व वार्त्तिक) प्रकरणों को बालमनोरमा व तत्त्वबोधिनी (हिन्दी सहायता: भैमीव्याख्या भाग ४) के साथ पढ़ें और व्यतिक्रम के सभी सूत्रों-वार्त्तिकों की सारणी बनाएँ।
+              </label>
+            </li>
+            <li class="checklist-item">
+              <input type="checkbox" id="step2" />
+              <label for="step2">
+                <span class="check-title">चरण २ — काशिका, न्यास व पदमञ्जरी का गहन पठन</span>
+                <span class="ref-num">२.१.५७</span> (<em>विशेषणं विशेष्येण बहुलम्</em>), <span class="ref-num">२.१.५३–७२</span>, <span class="ref-num">२.२.३०–३१</span> तथा <span class="ref-num">२.२.३५–३८</span> पर काशिका, न्यास और पदमञ्जरी से उभयतः भेदकता, द्रव्य-गुण, जाति-अवियोज्यता, वैदिक चोदना व महाविषयत्व के मूल उद्धरण नोट करें।
+              </label>
+            </li>
+            <li class="checklist-item">
+              <input type="checkbox" id="step3" />
+              <label for="step3">
+                <span class="check-title">चरण ३ — महाभाष्य का चयनित स्वाध्याय</span>
+                सम्पूर्ण महाभाष्य से पूर्व <strong>कर्मधारयाह्निक (<span class="ref-num">२.१.५१–७२</span>, विशेषतः २.१.५७ कृष्णतिलाः प्रसंग)</strong>, <strong>बहुव्रीहिद्वन्द्वाह्निक (<span class="ref-num">२.२.२३–३८</span>)</strong> तथा <strong>समर्थाह्निक (<span class="ref-num">२.१.१</span>)</strong> के चुनिन्दा स्थल पढ़ें (जोशी–रूडबर्गेन संस्करण व पं. युधिष्ठिर मीमांसक हिन्दी व्याख्या सहित)।
+              </label>
+            </li>
+            <li class="checklist-item">
+              <input type="checkbox" id="step4" />
+              <label for="step4">
+                <span class="check-title">चरण ४ — आधुनिक शोधपत्रों से तुलनात्मक दृष्टि व नोट्स-समन्वय</span>
+                एस.डी. जोशी (1966), सिनिरुद्ध दाश (1987), पाञ्चाल–कुलकर्णी (2018), मोच्ची–पोन्तिल्लो (2019), मोच्ची (2023, 2024) और कान्दोत्ती–पोन्तिल्लो (2024 — <em>Constituent-Order in Sanskrit Bahuvrīhi Compounds</em>) के निष्कर्षों को अपने पारम्परिक नोट्स में जोड़ें।
+              </label>
+            </li>
+          </ul>
+
+          <div class="callout callout-info" style="margin-top:16px;">
+            <div class="callout-title">पुस्तकालय एवं डिजिटल स्रोत परामर्श :</div>
+            <p style="margin-bottom:0;">
+              सम्पूर्णानन्द संस्कृत वि.वि. (वाराणसी), श्री लाल बहादुर शास्त्री राष्ट्रीय संस्कृत वि.वि. (नई दिल्ली), केन्द्रीय संस्कृत वि.वि. (गङ्गानाथ झा परिसर, प्रयागराज) तथा CASS (पुणे) के पुस्तकालयों में <em>सारस्वती सुषमा</em>, <em>सागरिका</em>, <em>शोधप्रभा</em>, <em>संस्कृतविमर्शः</em> व <em>JGJRI</em> की पुरानी प्रतियाँ तथा मुक्त-अभिगम भण्डार <strong>शोधगंगा (shodhganga.inflibnet.ac.in)</strong> आपके स्वाध्याय में प्रत्यक्ष सहायक होंगे।
+            </p>
+          </div>
+        </section>
+
+        <footer class="footer-note">
+          पाणिनीय व्याकरण लघु-शोध स्वाध्याय-नोट्स • ऊपर दिए गए <strong>PDF / प्रिन्ट</strong> बटन से आप इसे सीधे PDF के रूप में सहेज सकते हैं।
+        </footer>
+
+      </article>
+    </main>
+  </div>
+
+  <script>
+    // Dark / Light Theme Toggle
+    function toggleTheme() {
+      const root = document.documentElement;
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("samasa_notes_theme", next); } catch (e) {}
+    }
+
+    (function initTheme() {
+      try {
+        const saved = localStorage.getItem("samasa_notes_theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+
+    // Mobile TOC Toggle
+    const mobileTocBtn = document.getElementById("mobileTocBtn");
+    const sidebar = document.getElementById("sidebar");
+    if (mobileTocBtn && sidebar) {
+      mobileTocBtn.addEventListener("click", () => {
+        sidebar.classList.toggle("open");
+      });
+      sidebar.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => sidebar.classList.remove("open"));
+      });
+    }
+
+    // Reading Checklist Progress with Local Storage
+    const checkboxes = document.querySelectorAll('#readingChecklist input[type="checkbox"]');
+    const progressText = document.getElementById("progressText");
+    const progressFill = document.getElementById("progressFill");
+
+    function updateProgress() {
+      let done = 0;
+      const state = {};
+      checkboxes.forEach((cb) => {
+        const item = cb.closest(".checklist-item");
+        if (cb.checked) {
+          done++;
+          item.classList.add("done");
+        } else {
+          item.classList.remove("done");
+        }
+        state[cb.id] = cb.checked;
+      });
+      const pct = Math.round((done / checkboxes.length) * 100);
+      progressText.textContent = `स्वाध्याय प्रगति: ${done} / ${checkboxes.length} चरण पूर्ण (${pct}%)`;
+      progressFill.style.width = pct + "%";
+      try { localStorage.setItem("samasa_notes_steps", JSON.stringify(state)); } catch (e) {}
+    }
+
+    (function restoreChecklist() {
+      try {
+        const saved = JSON.parse(localStorage.getItem("samasa_notes_steps") || "{}");
+        checkboxes.forEach((cb) => {
+          if (saved[cb.id]) cb.checked = true;
+        });
+      } catch (e) {}
+      updateProgress();
+    })();
+
+    checkboxes.forEach((cb) => cb.addEventListener("change", updateProgress));
+  </script>
+</body>
+</html>
