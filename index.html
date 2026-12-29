@@ -1,75 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="श्रीहरिप्रिया आश्रम — श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्">
-  <title>श्रीहरिप्रिया आश्रम | संस्कृत वैदिक गुरुकुलम्</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम् — वैदिक शिक्षा, संस्कार और सेवा">
+<title>श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="top-mantra">
-    <span>।। श्रीमते रामानुजाय नमः ।।</span>
-    <span>।। श्रीवेदपुरुषाय नमः ।।</span>
-  </div>
-
-  <header class="site-header" id="siteHeader">
-    <div class="header-inner">
-      <button class="brand" data-page="home" aria-label="मुख्यपृष्ठ">
-        <span class="emblem" aria-hidden="true">
-          <span class="emblem-om">ॐ</span><span class="emblem-lotus">❀</span>
-        </span>
-        <span class="brand-text">
-          <strong>श्रीहरिप्रिया आश्रम</strong>
-          <small>श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्</small>
-        </span>
-      </button>
-      <button class="menu-toggle" id="menuToggle" aria-label="मेनू खोलें" aria-expanded="false">☰</button>
-      <nav class="main-nav" id="mainNav" aria-label="मुख्य नेविगेशन">
-        <button class="nav-item active" data-page="home">🏠 <span>मुख्यपृष्ठ</span></button>
-        <button class="nav-item" data-page="ashram">🛕 <span>आश्रम</span></button>
-        <button class="nav-item" data-page="gurukul">🎓 <span>गुरुकुल</span></button>
-        <button class="nav-item" data-page="activities">🌿 <span>गतिविधियाँ</span></button>
-        <button class="nav-item" data-page="events">📅 <span>कार्यक्रम</span></button>
-        <button class="nav-item" data-page="library">📚 <span>पुस्तकालय</span></button>
-        <button class="nav-item" data-page="elibrary">📖 <span>ई-पुस्तकालय</span></button>
-        <button class="nav-item" data-page="publications">📜 <span>प्रकाशन</span></button>
-        <button class="nav-item" data-page="gallery">🖼️ <span>गैलरी</span></button>
-        <button class="nav-item" data-page="seva">🙏 <span>सेवा</span></button>
-        <button class="nav-item" data-page="donation">💰 <span>सहयोग/दान</span></button>
-        <button class="nav-item" data-page="contact">📞 <span>सम्पर्क</span></button>
-      </nav>
-    </div>
-  </header>
-
-  <main id="app" tabindex="-1"></main>
-
-  <footer class="site-footer">
-    <div class="footer-pattern"></div>
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <span class="emblem small"><span class="emblem-om">ॐ</span><span class="emblem-lotus">❀</span></span>
-        <div><h3>श्रीहरिप्रिया आश्रम</h3><p>श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्</p></div>
-      </div>
-      <div class="footer-quotes">
-        <span>“वसुधैव कुटुम्बकम्”</span>
-        <span>“सर्वे भवन्तु सुखिनः”</span>
-      </div>
-      <div class="footer-links">
-        <button data-page="home">मुख्यपृष्ठ</button>
-        <button data-page="gurukul">गुरुकुल</button>
-        <button data-page="elibrary">ई-पुस्तकालय</button>
-        <button data-page="seva">सेवा</button>
-        <button data-page="contact">सम्पर्क</button>
-      </div>
-      <div class="copyright">© <span id="year"></span> श्रीहरिप्रिया आश्रम · श्रीहरिप्रिया सुरभारती सेवा ट्रस्ट</div>
-    </div>
-  </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="mantra"><span>॥ श्रीमते रामानुजाय नमः ॥</span><span>॥ जय श्रीमन्नारायण ॥</span></div>
+<header class="header"><a class="brand" href="#home"><span class="seal">ॐ</span><span><b data-hi="श्रीहरिप्रिया आश्रम" data-sa="श्रीहरिप्रियाश्रमः" data-en="Shriharipriya Ashram">श्रीहरिप्रिया आश्रम</b><small data-hi="श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्" data-sa="श्रीहरिप्रिया संस्कृतवैदिकगुरुकुलम्" data-en="Sanskrit Vedic Gurukulam">श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्</small></span></a>
+<button class="menu" id="menuBtn" aria-label="मेनू">☰</button><nav id="nav">
+<a href="#home" data-hi="मुख्यपृष्ठ" data-sa="मुखपृष्ठम्" data-en="Home">मुख्यपृष्ठ</a><a href="#about" data-hi="परिचय" data-sa="परिचयः" data-en="About">परिचय</a><a href="#gurukul" data-hi="गुरुकुल" data-sa="गुरुकुलम्" data-en="Gurukulam">गुरुकुल</a><a href="#activities" data-hi="गतिविधियाँ" data-sa="गतिविधयः" data-en="Activities">गतिविधियाँ</a><a href="#events" data-hi="कार्यक्रम" data-sa="कार्यक्रमाः" data-en="Events">कार्यक्रम</a><a href="#library" data-hi="पुस्तकालय" data-sa="पुस्तकालयः" data-en="Library">पुस्तकालय</a><a href="#seva" data-hi="सेवा" data-sa="सेवा" data-en="Seva">सेवा</a><a href="#contact" data-hi="सम्पर्क" data-sa="सम्पर्कः" data-en="Contact">सम्पर्क</a></nav>
+<div class="lang"><button data-lang="hi" class="selected">हि</button><button data-lang="sa">सं</button><button data-lang="en">EN</button></div></header>
+<main>
+<section class="hero" id="home"><div class="hero-shade"></div><div class="hero-content"><p class="eyebrow" data-hi="॥ विद्या · संस्कार · सेवा ॥" data-sa="॥ विद्या · संस्काराः · सेवा ॥" data-en="KNOWLEDGE · VALUES · SERVICE">॥ विद्या · संस्कार · सेवा ॥</p><h1 data-hi="श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्" data-sa="श्रीहरिप्रिया संस्कृतवैदिकगुरुकुलम्" data-en="Shriharipriya Sanskrit Vedic Gurukulam">श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्</h1><p class="hero-lead" data-hi="वैदिक ज्ञान, भारतीय संस्कृति और मानवीय मूल्यों के संरक्षण एवं संवर्धन का पावन संकल्प।" data-sa="वैदिकज्ञानस्य भारतीयसंस्कृतेश्च संरक्षणसंवर्धनयोः पवित्रः संकल्पः।" data-en="A sacred commitment to preserving Vedic wisdom, Indian culture and human values.">वैदिक ज्ञान, भारतीय संस्कृति और मानवीय मूल्यों के संरक्षण एवं संवर्धन का पावन संकल्प।</p><div class="actions"><a class="btn gold" href="#about" data-hi="गुरुकुल को जानें" data-sa="गुरुकुलं जानीत" data-en="Discover the Gurukulam">गुरुकुल को जानें</a><a class="btn outline" href="#seva" data-hi="सेवा में सहभागी बनें" data-sa="सेवायां सहभागी भवत" data-en="Support our Seva">सेवा में सहभागी बनें</a></div></div><div class="hero-mark">ॐ</div></section>
+<div class="verse"><span>“सा विद्या या विमुक्तये”</span><small data-hi="वही विद्या है जो मुक्ति का मार्ग प्रशस्त करे।" data-sa="या विद्या विमुक्तये सा एव विद्या।" data-en="True knowledge leads towards liberation.">वही विद्या है जो मुक्ति का मार्ग प्रशस्त करे।</small></div>
+<section class="section" id="about"><div class="section-head"><span class="kicker">OUR TRADITION</span><h2 data-hi="गुरुकुल का परिचय" data-sa="गुरुकुलपरिचयः" data-en="About the Gurukulam">गुरुकुल का परिचय</h2><i></i></div><div class="about-grid"><div class="about-art"><div class="art-inner"><span>ॐ</span><b>॥ ज्ञानं परमं बलम् ॥</b></div></div><div><h3 data-hi="परम्परा से प्रेरित, भविष्य के लिए समर्पित" data-sa="परम्परया प्रेरितम्, भविष्याय समर्पितम्" data-en="Rooted in tradition, dedicated to the future">परम्परा से प्रेरित, भविष्य के लिए समर्पित</h3><p data-hi="श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम् भारतीय ज्ञान-परम्परा, संस्कृत भाषा, वेदाध्ययन और सदाचारपूर्ण जीवन-मूल्यों के प्रसार के उद्देश्य से समर्पित संस्थान है।" data-sa="श्रीहरिप्रिया संस्कृतवैदिकगुरुकुलं भारतीयज्ञानपरम्परायाः, संस्कृतभाषायाः, वेदाध्ययनस्य सदाचारस्य च प्रसाराय समर्पितम्।" data-en="Shriharipriya Sanskrit Vedic Gurukulam is dedicated to Indian knowledge traditions, Sanskrit learning, Vedic studies and a life guided by noble values.">श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम् भारतीय ज्ञान-परम्परा, संस्कृत भाषा, वेदाध्ययन और सदाचारपूर्ण जीवन-मूल्यों के प्रसार के उद्देश्य से समर्पित संस्थान है।</p><a class="text-link" href="#gurukul" data-hi="और जानें →" data-sa="अधिकं जानीत →" data-en="Learn more →">और जानें →</a></div></div></section>
+<section class="section soft" id="gurukul"><div class="section-head"><span class="kicker">VEDIC EDUCATION</span><h2 data-hi="हमारे गुरुकुल की विशेषताएँ" data-sa="गुरुकुलस्य विशेषताः" data-en="Our Gurukulam">हमारे गुरुकुल की विशेषताएँ</h2><i></i></div><div class="cards"><article class="feature"><span>📜</span><h3 data-hi="वेद एवं संस्कृत अध्ययन" data-sa="वेद-संस्कृताध्ययनम्" data-en="Vedic & Sanskrit Studies">वेद एवं संस्कृत अध्ययन</h3><p data-hi="शास्त्रीय परम्परा के अनुरूप अध्ययन-अध्यापन।" data-sa="शास्त्रीयपरम्परानुसारम् अध्ययनम् अध्यापनं च।" data-en="Learning rooted in classical traditions.">शास्त्रीय परम्परा के अनुरूप अध्ययन-अध्यापन।</p></article><article class="feature"><span>🪔</span><h3 data-hi="संस्कार एवं चरित्र निर्माण" data-sa="संस्काराः चरित्रनिर्माणं च" data-en="Values & Character">संस्कार एवं चरित्र निर्माण</h3><p data-hi="अनुशासन, सदाचार और सेवा-भाव का विकास।" data-sa="अनुशासनस्य सदाचारस्य सेवाभावस्य च विकासः।" data-en="Cultivating discipline, integrity and service.">अनुशासन, सदाचार और सेवा-भाव का विकास।</p></article><article class="feature"><span>🌱</span><h3 data-hi="समग्र व्यक्तित्व विकास" data-sa="समग्रव्यक्तित्वविकासः" data-en="Holistic Development">समग्र व्यक्तित्व विकास</h3><p data-hi="ज्ञान, कौशल और जीवनोपयोगी शिक्षा का समन्वय।" data-sa="ज्ञानस्य कौशलस्य जीवनोपयोगिशिक्षायाश्च समन्वयः।" data-en="A balance of knowledge, skills and practical learning.">ज्ञान, कौशल और जीवनोपयोगी शिक्षा का समन्वय।</p></article></div></section>
+<section class="section" id="activities"><div class="section-head"><span class="kicker">CULTURE & LEARNING</span><h2 data-hi="गतिविधियाँ" data-sa="गतिविधयः" data-en="Activities">गतिविधियाँ</h2><i></i></div><div class="activity-strip"><div>📖 <b data-hi="स्वाध्याय एवं शास्त्रचर्चा" data-sa="स्वाध्यायः शास्त्रचर्चा च" data-en="Self-study & discourse">स्वाध्याय एवं शास्त्रचर्चा</b></div><div>🕉️ <b data-hi="वैदिक अनुष्ठान" data-sa="वैदिकानुष्ठानानि" data-en="Vedic observances">वैदिक अनुष्ठान</b></div><div>🎭 <b data-hi="सांस्कृतिक आयोजन" data-sa="सांस्कृतिकायोजनानि" data-en="Cultural programmes">सांस्कृतिक आयोजन</b></div></div></section>
+<section class="section soft" id="events"><div class="section-head"><span class="kicker">UPDATES</span><h2 data-hi="आगामी कार्यक्रम एवं समाचार" data-sa="आगामिकार्यक्रमाः समाचाराश्च" data-en="Events & News">आगामी कार्यक्रम एवं समाचार</h2><i></i><p data-hi="गुरुकुल की नवीन गतिविधियों की जानकारी।" data-sa="गुरुकुलस्य नवीनगतिविधीनां विवरणम्।" data-en="The latest updates from our Gurukulam.">गुरुकुल की नवीन गतिविधियों की जानकारी।</p></div><div id="eventsList" class="event-grid"><article class="event-card"><span class="event-date">सूचना</span><h3>कार्यक्रमों की जानकारी शीघ्र प्रकाशित की जाएगी।</h3><p>नवीन समाचार एवं आयोजन यहाँ प्रदर्शित होंगे।</p></article></div></section>
+<section class="section" id="library"><div class="section-head"><span class="kicker">KNOWLEDGE CENTRE</span><h2 data-hi="पुस्तकालय एवं ई-पुस्तकालय" data-sa="ग्रन्थालयः ई-ग्रन्थालयश्च" data-en="Library & E-Library">पुस्तकालय एवं ई-पुस्तकालय</h2><i></i></div><div class="library-panel"><span>📚</span><div><h3 data-hi="ज्ञान-साधना का केन्द्र" data-sa="ज्ञानसाधनाकेन्द्रम्" data-en="A centre for learning">ज्ञान-साधना का केन्द्र</h3><p data-hi="संस्कृत साहित्य, वैदिक ग्रन्थ, शोध एवं उपयोगी पुस्तकों का संग्रह।" data-sa="संस्कृतसाहित्यस्य वैदिकग्रन्थानां शोधसामग्र्याश्च संग्रहः।" data-en="A collection of Sanskrit literature, Vedic texts and useful study resources.">संस्कृत साहित्य, वैदिक ग्रन्थ, शोध एवं उपयोगी पुस्तकों का संग्रह।</p><small>ई-पुस्तकें शीघ्र उपलब्ध होंगी।</small></div></div></section>
+<section class="section seva" id="seva"><div class="section-head"><span class="kicker">BE A PART OF SEVA</span><h2 data-hi="सेवा एवं सहयोग" data-sa="सेवा सहयोगश्च" data-en="Seva & Support">सेवा एवं सहयोग</h2><i></i></div><p data-hi="विद्या, अन्न और संस्कार की सेवा में आपका सहयोग विद्यार्थियों के उज्ज्वल भविष्य का आधार बन सकता है।" data-sa="विद्यायाः अन्नस्य संस्काराणां च सेवायां भवतः सहयोगः विद्यार्थिनां उज्ज्वलभविष्यस्य आधारः भवितुम् अर्हति।" data-en="Your support for education, food and values can help shape a brighter future for our students.">विद्या, अन्न और संस्कार की सेवा में आपका सहयोग विद्यार्थियों के उज्ज्वल भविष्य का आधार बन सकता है।</p><div class="seva-tags"><span>अन्नदानम्</span><span>विद्यादानम्</span><span>वस्त्रदानम्</span></div><a class="btn gold" href="#contact" data-hi="सहयोग हेतु सम्पर्क करें" data-sa="सहयोगाय सम्पर्कं कुर्वन्तु" data-en="Contact to contribute">सहयोग हेतु सम्पर्क करें</a></section>
+<section class="section contact" id="contact"><div class="section-head"><span class="kicker">GET IN TOUCH</span><h2 data-hi="सम्पर्क करें" data-sa="सम्पर्कं कुर्वन्तु" data-en="Contact Us">सम्पर्क करें</h2><i></i></div><div class="contact-grid"><div><h3>श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्</h3><p>श्री सनातन धर्म मन्दिर परिसर,<br>राजा लेन, शीदीपुरा, करोल बाग, नई दिल्ली।</p><p><b>सम्पर्क:</b> +91 98108 16905</p></div><div class="contact-note"><span>🙏</span><p>“विद्यादानं महादानम्”</p><small>॥ जय श्रीमन्नारायण ॥</small></div></div></section>
+</main>
+<footer><div class="footer-brand">ॐ <b>श्रीहरिप्रिया संस्कृत वैदिक गुरुकुलम्</b></div><p>॥ वसुधैव कुटुम्बकम् ॥</p><small>© <span id="year"></span> श्रीहरिप्रिया आश्रम। सर्वाधिकार सुरक्षित।</small><a href="admin.html" class="admin-link">Admin Login</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
